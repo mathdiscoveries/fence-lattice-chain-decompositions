@@ -1,0 +1,475 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Fence Posets and Lexicographic Chain Decompositions: A 10-Element Counterexample and Nested F(a, 2, 2, d) Chains"
+  description: >-
+    Refutes Elizalde and Sagan's Conjecture/Question 4.6 on lexicographic chain decompositions of
+    fence ideal lattices at the 10-element symmetric-rank fence F(2,1,1,1,1,1,2) (105 ideals,
+    16,451 linear extensions): every linear extension fails SCD, BCD, TCD, and NCD under both Mode
+    1 (printed increasing-sequence reading) and Mode 2 (0/1-word reading, 0 < 1). Gives a 19-chain
+    non-extension Mode-1 SCD witness leaving McConville-Sagan-Smyth Conjecture 6.2 intact; proves
+    |L(a,2,2,d)| = 5ad + 7a + 7d + 10 and constructs a nested BCD for every four-part fence
+    F(a,2,2,d) (a, d >= 1), settling Conjecture 1.5 for that family; separates Mode 1 (0/12,000
+    BCDs) from Mode 2 (598/12,000 BCDs) at F(3,2,2,3); and certifies the exhaustive n <= 10 census
+    (511 compositions), full 16,451-extension Mode-1 diagnostics, and n = 11 passing upper bounds.
+    Pure-kernel Lean 4.35 + Mathlib (6/7 main, 6/6 abstract, 88 compared theorems, 514 audited
+    declarations in archive, zero sorry, zero native_decide, standard axioms only; unrefereed).
+    https://mathdiscoveries.org/results/fence-lattice-chain-decompositions
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["06A07", "06D05", "05A17", "68V15"]
+
+sources:
+  - title: "Fence Posets and Lexicographic Chain Decompositions: A 10-Element Counterexample and Nested F(a, 2, 2, d) Chains"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/fence-lattice-chain-decompositions"
+    type: paper
+    location: "https://mathdiscoveries.org/results/fence-lattice-chain-decompositions"
+    relationship: formalizes
+    author_endorsement: participated
+    note: >-
+      Companion version 2 preprint. Covers 6/7 main results (86%) and all 6/6 abstract claims (100%)
+      unconditionally in pure-kernel Lean 4, plus the Lean upper bounds and two named Mode-1
+      refutations for Proposition 9 (exact n = 11 census, lean_plus_cert): 88 compared theorems in
+      this repository and 514 audited declarations in the companion verification archive's
+      axiom-audit snapshot. Generated and checked by AI research agents built and
+      directed by Tyler B. Hughes. No human mathematician has yet refereed the proof.
+  - title: "Partial rank symmetry of distributive lattices for fences"
+    authors:
+      - "Sergi Elizalde"
+      - "Bruce E. Sagan"
+    id: "https://doi.org/10.1007/s00026-022-00600-8"
+    type: paper
+    location: "Annals of Combinatorics 27(2) (2023), 433-454"
+    relationship: background
+    note: "Poses Conjecture/Question 4.6 on linear-extension lexicographic chain decompositions of fence lattices."
+  - title: "On a rank-unimodality conjecture of Morier-Genoud and Ovsienko"
+    authors:
+      - "Thomas McConville"
+      - "Bruce E. Sagan"
+      - "Clifford Smyth"
+    id: "https://doi.org/10.1016/j.disc.2021.112483"
+    type: paper
+    location: "Discrete Mathematics 344(8) (2021), 112483"
+    relationship: background
+    note: "Formulates Conjectures 1.4, 1.5, and 6.2 and introduces greedy lexicographic chain decompositions."
+  - title: "Rank polynomials of fence posets are unimodal"
+    authors:
+      - "Ezgi Kantarci Oguz"
+      - "Mohan Ravichandran"
+    id: "https://doi.org/10.1016/j.disc.2022.113218"
+    type: paper
+    location: "Discrete Mathematics 346(2) (2023), 113218"
+    relationship: background
+    note: "Proves rank unimodality and interlacing of fence ideal lattices (Theorem 1.2 of Elizalde-Sagan)."
+
+related_formalizations: []
+
+status:
+  scope: >-
+    All 88 compared theorems in comparator.json and all 224 FenceLexCounterexample modules in this
+    repository compile cleanly under leanprover/lean4:v4.35.0 with Mathlib, zero sorry, zero
+    native_decide, and only standard axioms [propext, Classical.choice, Quot.sound]; all 514 public
+    declarations of the companion manuscript snapshot are axiom-audited in the downloadable
+    verification archive at mathdiscoveries.org. sorry_count does not count the sorry bodies of the
+    statements in Challenge.lean, which Solution.lean proves. In Proposition 9 (n = 11 exact census),
+    upper bounds (499 Mode-1 and 485 Mode-2 passing witnesses) and two named Mode-1 refutations are
+    proved in Lean 4 while the remaining 38 unnamed n = 11 refutations rely on archived external
+    C/Python census logs.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI research agents built and directed by Tyler B. Hughes"
+      tool_setup: "AI research agents produced the computational discovery, repaired peel proof, Lean 4.35 pure-kernel formalization, and cross-family statement-fidelity audits (Google Gemini on version 1 claims; OpenAI Codex on version 2 Max-Lean claims)."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine"
+      prompting_notes: "Statement-first pure-kernel formalization."
+  spend_usd: "not tracked"
+  notes: "AI research agents built and directed by Tyler B. Hughes generated and checked this work. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None on the 6 pure-kernel main results or 6 abstract claims; Proposition 9 (exact n = 11 failure counts: 13 Mode-1, 27 Mode-2) has its upper bounds (all 499 Mode-1 and 485 Mode-2 passing witnesses) and two named Mode-1 refutations (F(3,2,2,3) and F(3,1,1,1,1,3)) proved in pure-kernel Lean 4, while the remaining 11 unnamed Mode-1 and 27 Mode-2 n = 11 refutations (3,037,595 linear extensions) are discharged by archived external C/Python census logs."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI review agents directed by Tyler B. Hughes"
+  notes: >-
+    All 9 Lean-attributed claims passed cross-family statement-fidelity audits (Google Gemini
+    against Anthropic formalizer on version 1 claims; OpenAI Codex against Google/Anthropic
+    formalizers on version 2 Max-Lean claims) and full axiom verification across all 88 compared
+    theorems in Palomar CI plus 514/514 declarations in the companion verification archive's
+    axiom-audit receipt. No human mathematician has yet refereed the proof.
+
+alignment:
+  namespace: "FenceLexCounterexample"
+  statements:
+    - source: "fenceLe_iff_fenceLeBool"
+      lean: "FenceLexCounterexample.fenceLe_iff_fenceLeBool"
+      module: "Solution"
+      status: proved
+    - source: "fenceLe_refl"
+      lean: "FenceLexCounterexample.fenceLe_refl"
+      module: "Solution"
+      status: proved
+    - source: "fenceLe_antisymm"
+      lean: "FenceLexCounterexample.fenceLe_antisymm"
+      module: "Solution"
+      status: proved
+    - source: "fenceLe_trans"
+      lean: "FenceLexCounterexample.fenceLe_trans"
+      module: "Solution"
+      status: proved
+    - source: "pickLexMin_mem"
+      lean: "FenceLexCounterexample.pickLexMin_mem"
+      module: "Solution"
+      status: proved
+    - source: "extendChain_spec"
+      lean: "FenceLexCounterexample.extendChain_spec"
+      module: "Solution"
+      status: proved
+    - source: "exists_mem_minRank"
+      lean: "FenceLexCounterexample.exists_mem_minRank"
+      module: "Solution"
+      status: proved
+    - source: "lcdAux_spec"
+      lean: "FenceLexCounterexample.lcdAux_spec"
+      module: "Solution"
+      status: proved
+    - source: "headFence_refutation_mode1"
+      lean: "FenceLexCounterexample.headFence_refutation_mode1"
+      module: "Solution"
+      status: proved
+    - source: "headFence_refutation_mode2"
+      lean: "FenceLexCounterexample.headFence_refutation_mode2"
+      module: "Solution"
+      status: proved
+    - source: "headWitness_not_linearExtension"
+      lean: "FenceLexCounterexample.headWitness_not_linearExtension"
+      module: "Solution"
+      status: proved
+    - source: "headWitness_mode1_scd_ncd"
+      lean: "FenceLexCounterexample.headWitness_mode1_scd_ncd"
+      module: "Solution"
+      status: proved
+    - source: "exists_bcd_and_ncd_F_a22d"
+      lean: "FenceLexCounterexample.exists_bcd_and_ncd_F_a22d"
+      module: "Solution"
+      status: proved
+    - source: "exists_bcd_and_ncd_F_k22k"
+      lean: "FenceLexCounterexample.exists_bcd_and_ncd_F_k22k"
+      module: "Solution"
+      status: proved
+    - source: "exists_bcd_F_a22d_ge2"
+      lean: "FenceLexCounterexample.exists_bcd_F_a22d_ge2"
+      module: "Solution"
+      status: proved
+    - source: "exists_bcd_F_a221"
+      lean: "FenceLexCounterexample.exists_bcd_F_a221"
+      module: "Solution"
+      status: proved
+    - source: "exists_bcd_F_1221"
+      lean: "FenceLexCounterexample.exists_bcd_F_1221"
+      module: "Solution"
+      status: proved
+    - source: "card_orderIdeal_F_a22d"
+      lean: "FenceLexCounterexample.card_orderIdeal_F_a22d"
+      module: "Solution"
+      status: proved
+    - source: "card_orderIdeal_F_k22k"
+      lean: "FenceLexCounterexample.card_orderIdeal_F_k22k"
+      module: "Solution"
+      status: proved
+    - source: "lexIncLT_iff_lexWordLT_rev_of_card_eq"
+      lean: "FenceLexCounterexample.lexIncLT_iff_lexWordLT_rev_of_card_eq"
+      module: "Solution"
+      status: proved
+    - source: "isBCD_iff_isSCD_of_symmetric_ranks"
+      lean: "FenceLexCounterexample.isBCD_iff_isSCD_of_symmetric_ranks"
+      module: "Solution"
+      status: proved
+    - source: "isTCD_iff_isSCD_of_symmetric_ranks"
+      lean: "FenceLexCounterexample.isTCD_iff_isSCD_of_symmetric_ranks"
+      module: "Solution"
+      status: proved
+    - source: "isNCD_iff_isSCD_of_symmetric_peak"
+      lean: "FenceLexCounterexample.isNCD_iff_isSCD_of_symmetric_peak"
+      module: "Solution"
+      status: proved
+    - source: "f3223_refutation_mode1"
+      lean: "FenceLexCounterexample.f3223_refutation_mode1"
+      module: "Solution"
+      status: proved
+    - source: "f3223_mode2_bcd_count"
+      lean: "FenceLexCounterexample.f3223_mode2_bcd_count"
+      module: "Solution"
+      status: proved
+    - source: "f3223Mode2_isLinearExtension"
+      lean: "FenceLexCounterexample.f3223Mode2_isLinearExtension"
+      module: "Solution"
+      status: proved
+    - source: "f3223Mode2_bcd_ncd"
+      lean: "FenceLexCounterexample.f3223Mode2_bcd_ncd"
+      module: "Solution"
+      status: proved
+    - source: "f3223R3_not_linearExtension"
+      lean: "FenceLexCounterexample.f3223R3_not_linearExtension"
+      module: "Solution"
+      status: proved
+    - source: "f3223R3_mode1_bcd_ncd"
+      lean: "FenceLexCounterexample.f3223R3_mode1_bcd_ncd"
+      module: "Solution"
+      status: proved
+    - source: "card_orderIdeal_f3223"
+      lean: "FenceLexCounterexample.card_orderIdeal_f3223"
+      module: "Solution"
+      status: proved
+    - source: "rankCount_f3223"
+      lean: "FenceLexCounterexample.rankCount_f3223"
+      module: "Solution"
+      status: proved
+    - source: "card_linearExtension_f3223"
+      lean: "FenceLexCounterexample.card_linearExtension_f3223"
+      module: "Solution"
+      status: proved
+    - source: "paper_prop_f3223_sep"
+      lean: "FenceLexCounterexample.paper_prop_f3223_sep"
+      module: "Solution"
+      status: proved
+    - source: "census_counts_n2_10"
+      lean: "FenceLexCounterexample.census_counts_n2_10"
+      module: "Solution"
+      status: proved
+    - source: "card_orderIdeal_f12121"
+      lean: "FenceLexCounterexample.card_orderIdeal_f12121"
+      module: "Solution"
+      status: proved
+    - source: "census_mode1_n2_10"
+      lean: "FenceLexCounterexample.census_mode1_n2_10"
+      module: "Solution"
+      status: proved
+    - source: "census_mode2_n2_10"
+      lean: "FenceLexCounterexample.census_mode2_n2_10"
+      module: "Solution"
+      status: proved
+    - source: "m2f01_refutation_mode2"
+      lean: "FenceLexCounterexample.m2f01_refutation_mode2"
+      module: "Solution"
+      status: proved
+    - source: "m2f02_refutation_mode2"
+      lean: "FenceLexCounterexample.m2f02_refutation_mode2"
+      module: "Solution"
+      status: proved
+    - source: "m2f03_refutation_mode2"
+      lean: "FenceLexCounterexample.m2f03_refutation_mode2"
+      module: "Solution"
+      status: proved
+    - source: "m2f04_refutation_mode2"
+      lean: "FenceLexCounterexample.m2f04_refutation_mode2"
+      module: "Solution"
+      status: proved
+    - source: "m2f05_refutation_mode2"
+      lean: "FenceLexCounterexample.m2f05_refutation_mode2"
+      module: "Solution"
+      status: proved
+    - source: "m2f06_refutation_mode2"
+      lean: "FenceLexCounterexample.m2f06_refutation_mode2"
+      module: "Solution"
+      status: proved
+    - source: "m2f07_refutation_mode2"
+      lean: "FenceLexCounterexample.m2f07_refutation_mode2"
+      module: "Solution"
+      status: proved
+    - source: "m2f08_refutation_mode2"
+      lean: "FenceLexCounterexample.m2f08_refutation_mode2"
+      module: "Solution"
+      status: proved
+    - source: "m2f09_refutation_mode2"
+      lean: "FenceLexCounterexample.m2f09_refutation_mode2"
+      module: "Solution"
+      status: proved
+    - source: "m2f10_refutation_mode2"
+      lean: "FenceLexCounterexample.m2f10_refutation_mode2"
+      module: "Solution"
+      status: proved
+    - source: "m2f11_refutation_mode2"
+      lean: "FenceLexCounterexample.m2f11_refutation_mode2"
+      module: "Solution"
+      status: proved
+    - source: "m2f12_refutation_mode2"
+      lean: "FenceLexCounterexample.m2f12_refutation_mode2"
+      module: "Solution"
+      status: proved
+    - source: "headFence_mode1_diagnostics"
+      lean: "FenceLexCounterexample.headFence_mode1_diagnostics"
+      module: "Solution"
+      status: proved
+    - source: "headFence_mode1_at_least_two_off_center"
+      lean: "FenceLexCounterexample.headFence_mode1_at_least_two_off_center"
+      module: "Solution"
+      status: proved
+    - source: "census_counts_n11"
+      lean: "FenceLexCounterexample.census_counts_n11"
+      module: "Solution"
+      status: proved
+    - source: "census_mode1_n11_passing"
+      lean: "FenceLexCounterexample.census_mode1_n11_passing"
+      module: "Solution"
+      status: proved
+    - source: "census_mode2_n11_passing"
+      lean: "FenceLexCounterexample.census_mode2_n11_passing"
+      module: "Solution"
+      status: proved
+    - source: "card_orderIdeal_f311113"
+      lean: "FenceLexCounterexample.card_orderIdeal_f311113"
+      module: "Solution"
+      status: proved
+    - source: "card_linearExtension_f311113"
+      lean: "FenceLexCounterexample.card_linearExtension_f311113"
+      module: "Solution"
+      status: proved
+    - source: "f311113_refutation_mode1"
+      lean: "FenceLexCounterexample.f311113_refutation_mode1"
+      module: "Solution"
+      status: proved
+    - source: "paper_prop_census_n10_diag"
+      lean: "FenceLexCounterexample.paper_prop_census_n10_diag"
+      module: "Solution"
+      status: proved
+    - source: "paper_prop_census_n11_partial"
+      lean: "FenceLexCounterexample.paper_prop_census_n11_partial"
+      module: "Solution"
+      status: proved
+    - source: "card_orderIdeal_headFence"
+      lean: "FenceLexCounterexample.card_orderIdeal_headFence"
+      module: "Solution"
+      status: proved
+    - source: "rankCount_headFence"
+      lean: "FenceLexCounterexample.rankCount_headFence"
+      module: "Solution"
+      status: proved
+    - source: "hasSymmetricRanks_headFence"
+      lean: "FenceLexCounterexample.hasSymmetricRanks_headFence"
+      module: "Solution"
+      status: proved
+    - source: "headFence_unique_peak"
+      lean: "FenceLexCounterexample.headFence_unique_peak"
+      module: "Solution"
+      status: proved
+    - source: "headFence_equiv_cd_classes"
+      lean: "FenceLexCounterexample.headFence_equiv_cd_classes"
+      module: "Solution"
+      status: proved
+    - source: "card_linearExtension_headFence"
+      lean: "FenceLexCounterexample.card_linearExtension_headFence"
+      module: "Solution"
+      status: proved
+    - source: "card_orderIdeal_f111"
+      lean: "FenceLexCounterexample.card_orderIdeal_f111"
+      module: "Solution"
+      status: proved
+    - source: "rankCount_f111"
+      lean: "FenceLexCounterexample.rankCount_f111"
+      module: "Solution"
+      status: proved
+    - source: "hasSymmetricRanks_f111"
+      lean: "FenceLexCounterexample.hasSymmetricRanks_f111"
+      module: "Solution"
+      status: proved
+    - source: "card_linearExtension_f111"
+      lean: "FenceLexCounterexample.card_linearExtension_f111"
+      module: "Solution"
+      status: proved
+    - source: "card_mode1_scd_f111"
+      lean: "FenceLexCounterexample.card_mode1_scd_f111"
+      module: "Solution"
+      status: proved
+    - source: "card_mode2_scd_f111"
+      lean: "FenceLexCounterexample.card_mode2_scd_f111"
+      module: "Solution"
+      status: proved
+    - source: "esExt241_isLinearExtension"
+      lean: "FenceLexCounterexample.esExt241_isLinearExtension"
+      module: "Solution"
+      status: proved
+    - source: "headFirstExt_isLinearExtension"
+      lean: "FenceLexCounterexample.headFirstExt_isLinearExtension"
+      module: "Solution"
+      status: proved
+    - source: "headBestExt_isLinearExtension"
+      lean: "FenceLexCounterexample.headBestExt_isLinearExtension"
+      module: "Solution"
+      status: proved
+    - source: "headFirstExt_mode1_summary"
+      lean: "FenceLexCounterexample.headFirstExt_mode1_summary"
+      module: "Solution"
+      status: proved
+    - source: "headBestExt_mode1_summary"
+      lean: "FenceLexCounterexample.headBestExt_mode1_summary"
+      module: "Solution"
+      status: proved
+    - source: "theorem12_interlacing_n2_11"
+      lean: "FenceLexCounterexample.theorem12_interlacing_n2_11"
+      module: "Solution"
+      status: proved
+    - source: "fenceLe_iff_reflTransGen"
+      lean: "FenceLexCounterexample.fenceLe_iff_reflTransGen"
+      module: "Solution"
+      status: proved
+    - source: "fence_isLower_iff_coverEdges"
+      lean: "FenceLexCounterexample.fence_isLower_iff_coverEdges"
+      module: "Solution"
+      status: proved
+    - source: "fence_isLower_iff_adj"
+      lean: "FenceLexCounterexample.fence_isLower_iff_adj"
+      module: "Solution"
+      status: proved
+    - source: "covers_iff_exists_insert"
+      lean: "FenceLexCounterexample.covers_iff_exists_insert"
+      module: "Solution"
+      status: proved
+    - source: "lexWordLT_iff_lexKey_lt"
+      lean: "FenceLexCounterexample.lexWordLT_iff_lexKey_lt"
+      module: "Solution"
+      status: proved
+    - source: "lexIncLT_iff_lexKey_gt_of_card_eq"
+      lean: "FenceLexCounterexample.lexIncLT_iff_lexKey_gt_of_card_eq"
+      module: "Solution"
+      status: proved
+    - source: "lexIncLT_insert_iff"
+      lean: "FenceLexCounterexample.lexIncLT_insert_iff"
+      module: "Solution"
+      status: proved
+    - source: "lexWordLT_insert_iff"
+      lean: "FenceLexCounterexample.lexWordLT_insert_iff"
+      module: "Solution"
+      status: proved
+    - source: "lexLT_iff_modeKey_lt"
+      lean: "FenceLexCounterexample.lexLT_iff_modeKey_lt"
+      module: "Solution"
+      status: proved
+    - source: "isLinearExtension_iff_lt"
+      lean: "FenceLexCounterexample.isLinearExtension_iff_lt"
+      module: "Solution"
+      status: proved
+    - source: "isLinearExtension_fence_iff"
+      lean: "FenceLexCounterexample.isLinearExtension_fence_iff"
+      module: "Solution"
+      status: proved
+
+acknowledgements: "Built on Lean 4 and Mathlib."

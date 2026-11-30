@@ -1,0 +1,21 @@
+module
+
+public import FenceLexCounterexample.MaxLeanChunks.Defs
+
+/-!
+# Pure-Kernel Mode-2 Refutation Chunk `M2F08_02` for `F(2, 2, 1, 2, 2)` (2268 exts)
+
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Authors: Tyler B. Hughes
+-/
+
+@[expose] public section
+
+namespace FenceLexCounterexample.MaxLeanKernel
+
+open HeadKernel
+
+theorem m2f08_leaf_01 : kCheckAllM2 10 .scd m2f08Descs m2f08ByRank2 14 9 16 [(16, 0, 0)] = true := by
+  decide +kernel
+
+end FenceLexCounterexample.MaxLeanKernel

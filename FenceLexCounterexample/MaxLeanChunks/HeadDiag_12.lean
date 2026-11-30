@@ -1,0 +1,22 @@
+module
+
+public import FenceLexCounterexample.MaxLeanChunks.Defs
+
+/-!
+# Pure-Kernel `headFence` Mode-1 Diagnostic Chunk `HeadDiag_12` (420 exts)
+
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Authors: Tyler B. Hughes
+-/
+
+@[expose] public section
+
+namespace FenceLexCounterexample.MaxLeanKernel
+
+open HeadKernel
+
+theorem headDiag_leaf_15 : kDiagHeadM1Aux 7 137 (1 + Nat.pow 2 8 + Nat.pow 2 9 + Nat.pow 2 137) [(128, 0, 0), (1, 0, 0), (8, 0, 0)] HeadDiagAcc.zero =
+    { totalExts := 420, offHist := [0, 0, 0, 0, 1, 0, 8, 5, 14, 20, 20, 47, 35, 56, 57, 60, 38, 32, 15, 9, 1, 2, 0], chainHist := [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 12, 82, 139, 100, 62, 20, 5, 0], first18 := 266 } := by
+  decide +kernel
+
+end FenceLexCounterexample.MaxLeanKernel

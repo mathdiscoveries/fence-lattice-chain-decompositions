@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+type: software
+message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below. Generated and checked by AI research agents. No human mathematician has yet refereed the proof."
+title: "Fence Posets and Lexicographic Chain Decompositions: A 10-Element Counterexample and Nested F(a, 2, 2, d) Chains (Lean 4 Formalization)"
+abstract: "Pure-kernel Lean 4.35 + Mathlib formalization refuting Elizalde-Sagan Conjecture/Question 4.6 at the 10-element fence F(2,1,1,1,1,1,2) under both Mode 1 and Mode 2 across all 16,451 linear extensions, proving a 19-chain non-extension SCD witness for Conjecture 6.2, proving an unconditional nested BCD for all four-part fences F(a,2,2,d) (a, d >= 1), establishing complete Mode-1/Mode-2 separation at F(3,2,2,3), and certifying the full n <= 10 census, 16,451-extension diagnostics, and n = 11 passing upper bounds (6/7 main pure-kernel + 1/7 lean_plus_cert, 6/6 abstract claims, 88 compared theorems in Challenge.lean / Solution.lean; 514 audited declarations in the companion verification archive, zero sorry, zero native_decide, standard axioms only). Generated and checked by AI research agents. No human mathematician has yet refereed the proof."
+authors:
+  - family-names: "Hughes"
+    given-names: "Tyler B."
+    orcid: "https://orcid.org/0000-0001-6221-9014"
+version: "v2.0.0"
+date-released: "2026-11-29"
+license: "Apache-2.0"
+repository-code: "https://github.com/mathdiscoveries/fence-lattice-chain-decompositions"
+url: "https://mathdiscoveries.org/results/fence-lattice-chain-decompositions"
+keywords:
+  - "Lean 4"
+  - "formalized mathematics"
+  - "fence posets"
+  - "distributive lattices"
+  - "symmetric chain decompositions"
+  - "lexicographic chain decompositions"
