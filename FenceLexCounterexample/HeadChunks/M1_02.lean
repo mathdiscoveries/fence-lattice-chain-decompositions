@@ -6,6 +6,7 @@ Authors: Tyler B. Hughes
 module
 
 public import FenceLexCounterexample.HeadKernel
+import FenceLexCounterexample.HeadChunks.M1_01 -- serialize CI lake build RAM
 
 @[expose] public section
 

@@ -24,6 +24,7 @@ public import FenceLexCounterexample.MaxLeanChunks.M2F09_Agg
 public import FenceLexCounterexample.MaxLeanChunks.M2F10_Agg
 public import FenceLexCounterexample.MaxLeanChunks.M2F11_Agg
 public import FenceLexCounterexample.MaxLeanChunks.M2F12_Agg
+import FenceLexCounterexample.MaxLeanF3223 -- serialize CI lake build RAM
 
 /-!
 # Complete Pure-Kernel Exhaustive Census Through `n = 10` (All `511` Compositions)

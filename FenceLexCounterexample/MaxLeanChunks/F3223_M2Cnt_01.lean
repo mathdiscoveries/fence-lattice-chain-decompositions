@@ -1,6 +1,7 @@
 module
 
 public import FenceLexCounterexample.MaxLeanChunks.Defs
+import FenceLexCounterexample.MaxLeanChunks.F3223_M1_Agg -- serialize CI lake build RAM
 
 /-!
 # Pure-Kernel Mode-2 BCD Count Chunk `F3223_M2Cnt_01` for `F(3,2,2,3)` (155 exts)

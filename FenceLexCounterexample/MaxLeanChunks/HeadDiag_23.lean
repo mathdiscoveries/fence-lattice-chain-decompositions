@@ -1,6 +1,7 @@
 module
 
 public import FenceLexCounterexample.MaxLeanChunks.Defs
+import FenceLexCounterexample.MaxLeanChunks.HeadDiag_22 -- serialize CI lake build RAM
 
 /-!
 # Pure-Kernel `headFence` Mode-1 Diagnostic Chunk `HeadDiag_23` (378 exts)

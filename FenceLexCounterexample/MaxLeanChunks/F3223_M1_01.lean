@@ -1,6 +1,7 @@
 module
 
 public import FenceLexCounterexample.MaxLeanChunks.Defs
+import FenceLexCounterexample.MaxLeanChunks.F311113_M1_Agg -- serialize CI lake build RAM
 
 /-!
 # Pure-Kernel Mode-1 Sym Chunk `F3223_M1_01` for `F(3, 2, 2, 3)` (603 exts)

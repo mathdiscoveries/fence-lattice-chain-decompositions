@@ -10,6 +10,7 @@ public import Mathlib.Data.Fin.Tuple.Basic
 public import Mathlib.Data.List.OfFn
 
 import Mathlib.Tactic
+import FenceLexCounterexample.PeelBCDAllAD -- serialize CI lake build RAM
 
 /-!
 # Lexicographic Chain Decompositions (`lcd`): Mode 1 (Elizalde–Sagan Printed) & Mode 2 (Genuine 0/1-Word)

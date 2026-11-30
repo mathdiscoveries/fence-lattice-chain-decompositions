@@ -1,6 +1,7 @@
 module
 
 public import FenceLexCounterexample.MaxLeanKernel
+import FenceLexCounterexample.MaxLeanChunks.HeadDiag_Agg -- serialize CI lake build RAM
 
 /-!
 # Pure-Kernel Theorem 1.2 Rank-Interlacing Check for All 1,023 Compositions (2 <= n <= 11)

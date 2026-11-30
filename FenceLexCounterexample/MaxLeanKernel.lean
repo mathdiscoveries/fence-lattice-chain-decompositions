@@ -1,6 +1,7 @@
 module
 
 public import FenceLexCounterexample.HeadKernel
+import FenceLexCounterexample.HeadChunks -- serialize CI lake build RAM
 
 /-!
 # Zero-Mathlib Pure-Kernel Engine for Max-Lean Hardening of `FenceLexCounterexample`

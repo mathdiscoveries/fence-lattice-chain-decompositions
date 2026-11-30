@@ -18,6 +18,7 @@ public import FenceLexCounterexample.MaxLeanChunks.WitM2N11_05
 public import FenceLexCounterexample.MaxLeanChunks.WitM2N11_06
 public import FenceLexCounterexample.MaxLeanChunks.WitM2N11_07
 public import FenceLexCounterexample.MaxLeanChunks.WitM2N11_08
+import FenceLexCounterexample.MaxLeanCensusN10 -- serialize CI lake build RAM
 
 /-!
 # Pure-Kernel `n = 11` Positive Census Witnesses (`499` Mode 1 + `485` Mode 2)

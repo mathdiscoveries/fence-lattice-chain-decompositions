@@ -19,6 +19,7 @@ public import Mathlib.Order.Cover
 public import Mathlib.Order.Defs.PartialOrder
 
 import Mathlib.Tactic
+import FenceLexCounterexample.MaxLeanChunks.WitM2N11_08 -- serialize CI lake build RAM
 
 /-!
 # Fence Posets `F(α)`, Distributive Lattices `L(α)`, Chain Decompositions, & Symmetry Lemma

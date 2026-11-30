@@ -1,6 +1,7 @@
 module
 
 public import FenceLexCounterexample.MaxLeanKernel
+import FenceLexCounterexample.MaxLeanChunks.WitM2N11_01 -- serialize CI lake build RAM
 
 /-!
 # Pure-Kernel Witness Batch `WitM2N11_02` (61 witnesses)

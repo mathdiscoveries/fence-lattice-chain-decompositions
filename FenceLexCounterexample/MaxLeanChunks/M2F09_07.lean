@@ -1,6 +1,7 @@
 module
 
 public import FenceLexCounterexample.MaxLeanChunks.Defs
+import FenceLexCounterexample.MaxLeanChunks.M2F09_06 -- serialize CI lake build RAM
 
 /-!
 # Pure-Kernel Mode-2 Refutation Chunk `M2F09_07` for `F(1, 1, 1, 3, 1, 1, 1)` (407 exts)

@@ -6,6 +6,7 @@ public import FenceLexCounterexample.HeadKernel
 public import FenceLexCounterexample.HeadBridge
 public import FenceLexCounterexample.MaxLeanKernel
 import Mathlib.Tactic
+import FenceLexCounterexample.HeadCounterexample -- serialize CI lake build RAM
 
 /-!
 # General Soundness Bridge for `MaxLeanKernel` (Arbitrary Fences, Census, Symmetry & Counting)

@@ -4,6 +4,7 @@ public import FenceLexCounterexample.MaxLeanBridge
 public import FenceLexCounterexample.MaxLeanChunks.F3223_M1_Agg
 public import FenceLexCounterexample.MaxLeanChunks.F3223_M2Cnt_Agg
 public import FenceLexCounterexample.MaxLeanChunks.F311113_M1_Agg
+import FenceLexCounterexample.MaxLeanHeadDiag -- serialize CI lake build RAM
 
 /-!
 # Complete Pure-Kernel Verification of Proposition 7 (`F(3, 2, 2, 3)`) and `F(3, 1, 1, 1, 1, 3)`
