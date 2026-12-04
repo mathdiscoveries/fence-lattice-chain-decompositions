@@ -20,3 +20,9 @@ lake build Challenge Solution
 ```
 
 General Conjectures 1.5 and 6.2 of McConville, Sagan, and Smyth (2021) remain open. No human mathematician has yet refereed the proof.
+
+## Prior Work and Antecedents
+
+- **Sergi Elizalde and Bruce E. Sagan**, *"Partial rank symmetry of distributive lattices for fences"* (`https://doi.org/10.1007/s00026-022-00600-8`) — Poses Conjecture/Question 4.6 on linear-extension lexicographic chain decompositions of fence lattices.
+- **Thomas McConville, Bruce E. Sagan, and Clifford Smyth**, *"On a rank-unimodality conjecture of Morier-Genoud and Ovsienko"* (`https://doi.org/10.1016/j.disc.2021.112483`) — Formulates Conjectures 1.4, 1.5, and 6.2 and introduces greedy lexicographic chain decompositions.
+- **Ezgi Kantarci Oguz and Mohan Ravichandran**, *"Rank polynomials of fence posets are unimodal"* (`https://doi.org/10.1016/j.disc.2022.113218`) — Proves rank unimodality and interlacing of fence ideal lattices (Theorem 1.2 of Elizalde-Sagan).
