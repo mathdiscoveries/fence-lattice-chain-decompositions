@@ -5,6 +5,8 @@ Pure-kernel Lean 4 (`v4.35.0`) + Mathlib formalization covering **6 of 7 main re
 - **Companion preprint, interactive Lean 4 Proof Blueprint, and verification archive:** https://mathdiscoveries.org/results/fence-lattice-chain-decompositions
 - **Author:** Tyler B. Hughes (AI-assisted mathematical research and formalization; unrefereed)
 
+> **Metric transparency note:** Of the `88` entries in `comparator.json`, **81** are substantive compared mathematical theorems and **7** are structure/definition-field proof obligations required by `Challenge.lean` definitions (e.g., symmetry, looplessness, or equivalence inverse fields).
+
 ## Highlights
 
 - **Counterexample to Elizalde--Sagan Conjecture/Question 4.6 (`headFence_refutation_mode1`, `headFence_refutation_mode2`):** Across all $16{,}451$ linear extensions of the $10$-element fence $F(2,1,1,1,1,1,2)$ ($105$ ideals, symmetric rank sequence $1,4,8,13,17,19,17,13,8,4,1$), the greedy lexicographic chain decomposition fails to be an SCD, BCD, TCD, or NCD under both Mode 1 (printed increasing-sequence reading) and Mode 2 (genuine $0/1$-word reading, $0 < 1$).
@@ -23,6 +25,6 @@ General Conjectures 1.5 and 6.2 of McConville, Sagan, and Smyth (2021) remain op
 
 ## Prior Work and Antecedents
 
-- **Sergi Elizalde and Bruce E. Sagan**, *"Partial rank symmetry of distributive lattices for fences"* (`https://doi.org/10.1007/s00026-022-00600-8`) — Poses Conjecture/Question 4.6 on linear-extension lexicographic chain decompositions of fence lattices.
-- **Thomas McConville, Bruce E. Sagan, and Clifford Smyth**, *"On a rank-unimodality conjecture of Morier-Genoud and Ovsienko"* (`https://doi.org/10.1016/j.disc.2021.112483`) — Formulates Conjectures 1.4, 1.5, and 6.2 and introduces greedy lexicographic chain decompositions.
-- **Ezgi Kantarci Oguz and Mohan Ravichandran**, *"Rank polynomials of fence posets are unimodal"* (`https://doi.org/10.1016/j.disc.2022.113218`) — Proves rank unimodality and interlacing of fence ideal lattices (Theorem 1.2 of Elizalde-Sagan).
+- **Sergi Elizalde, Bruce E. Sagan**, *"Partial rank symmetry of distributive lattices for fences"* ([arXiv:2201.03044](https://arxiv.org/abs/2201.03044), [doi:10.1007/s00026-022-00600-8](https://doi.org/10.1007/s00026-022-00600-8)) — Poses Conjecture/Question 4.6 on linear-extension lexicographic chain decompositions of fence lattices. Preprint: https://arxiv.org/abs/2201.03044 (arXiv:2201.03044).
+- **Thomas McConville, Bruce E. Sagan, Clifford Smyth**, *"On a rank-unimodality conjecture of Morier-Genoud and Ovsienko"* ([arXiv:2008.13232](https://arxiv.org/abs/2008.13232), [doi:10.1016/j.disc.2021.112483](https://doi.org/10.1016/j.disc.2021.112483)) — Formulates Conjectures 1.4, 1.5, and 6.2 and introduces greedy lexicographic chain decompositions. Preprint: https://arxiv.org/abs/2008.13232 (arXiv:2008.13232).
+- **Ezgi Kantarci Oguz, Mohan Ravichandran**, *"Rank polynomials of fence posets are unimodal"* ([doi:10.1016/j.disc.2022.113218](https://doi.org/10.1016/j.disc.2022.113218)) — Proves rank unimodality and interlacing of fence ideal lattices (Theorem 1.2 of Elizalde-Sagan).

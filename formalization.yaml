@@ -40,7 +40,7 @@ sources:
       unconditionally in pure-kernel Lean 4, plus the Lean upper bounds and two named Mode-1
       refutations for Proposition 9 (exact n = 11 census, lean_plus_cert): 88 compared theorems in
       this repository and 514 audited declarations in the companion verification archive's
-      axiom-audit snapshot. Generated and checked by AI research agents built and
+      axiom-audit snapshot. Generated and checked by AI systems built and
       directed by Tyler B. Hughes. No human mathematician has yet refereed the proof.
   - title: "Partial rank symmetry of distributive lattices for fences"
     authors:
@@ -50,7 +50,7 @@ sources:
     type: paper
     location: "Annals of Combinatorics 27(2) (2023), 433-454"
     relationship: background
-    note: "Poses Conjecture/Question 4.6 on linear-extension lexicographic chain decompositions of fence lattices."
+    note: "Poses Conjecture/Question 4.6 on linear-extension lexicographic chain decompositions of fence lattices. Preprint: https://arxiv.org/abs/2201.03044 (arXiv:2201.03044)."
   - title: "On a rank-unimodality conjecture of Morier-Genoud and Ovsienko"
     authors:
       - "Thomas McConville"
@@ -60,7 +60,7 @@ sources:
     type: paper
     location: "Discrete Mathematics 344(8) (2021), 112483"
     relationship: background
-    note: "Formulates Conjectures 1.4, 1.5, and 6.2 and introduces greedy lexicographic chain decompositions."
+    note: "Formulates Conjectures 1.4, 1.5, and 6.2 and introduces greedy lexicographic chain decompositions. Preprint: https://arxiv.org/abs/2008.13232 (arXiv:2008.13232)."
   - title: "Rank polynomials of fence posets are unimodal"
     authors:
       - "Ezgi Kantarci Oguz"
@@ -70,6 +70,7 @@ sources:
     location: "Discrete Mathematics 346(2) (2023), 113218"
     relationship: background
     note: "Proves rank unimodality and interlacing of fence ideal lattices (Theorem 1.2 of Elizalde-Sagan)."
+
 
 related_formalizations: []
 
@@ -92,15 +93,15 @@ automation:
   methods:
     - method: agent
       models: []
-      framework: "AI research agents built and directed by Tyler B. Hughes"
-      tool_setup: "AI research agents produced the computational discovery, repaired peel proof, Lean 4.35 pure-kernel formalization, and cross-family statement-fidelity audits (Google Gemini on version 1 claims; OpenAI Codex on version 2 Max-Lean claims)."
+      framework: "AI systems built and directed by Tyler B. Hughes"
+      tool_setup: "AI systems produced the computational discovery, repaired peel proof, Lean 4.35 pure-kernel formalization, and cross-family statement-fidelity audits (Google Gemini on version 1 claims; OpenAI Codex on version 2 Max-Lean claims)."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine"
       prompting_notes: "Statement-first pure-kernel formalization."
   spend_usd: "not tracked"
-  notes: "AI research agents built and directed by Tyler B. Hughes generated and checked this work. No human mathematician has yet refereed the proof."
+  notes: "AI systems built and directed by Tyler B. Hughes generated and checked this work. No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: "None on the 6 pure-kernel main results or 6 abstract claims; Proposition 9 (exact n = 11 failure counts: 13 Mode-1, 27 Mode-2) has its upper bounds (all 499 Mode-1 and 485 Mode-2 passing witnesses) and two named Mode-1 refutations (F(3,2,2,3) and F(3,1,1,1,1,3)) proved in pure-kernel Lean 4, while the remaining 11 unnamed Mode-1 and 27 Mode-2 n = 11 refutations (3,037,595 linear extensions) are discharged by archived external C/Python census logs."
