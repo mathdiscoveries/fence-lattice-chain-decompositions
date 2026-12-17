@@ -11,12 +11,11 @@ public import Mathlib.Data.List.OfFn
 import Mathlib.Tactic
 
 /-!
-# Unconditional All-`(a, d)` Repaired Peel Nested-BCD Theorem for `F(a, 2, 2, d)` (`R20-3-2`)
+# Unconditional All-`(a, d)` Repaired Peel Nested-BCD Theorem for `F(a, 2, 2, d)` (all `(a, d)` family)
 
 Complete, 100% unconditional formalization of the repaired peel bottom-interlacing chain
 decomposition (BCD) for every four-part fence `F(a, 2, 2, d)` (`a ≥ 1, d ≥ 1`), incorporating
-the reviewer's Step 3 repair from `docs/shadow/round20/R20-3/review/review.md:174–205` and
-`docs/shadow/round20/R20-3/ERRATA.md:24–28`:
+the Step 3 peeling construction of the companion paper:
 
 1. **Exact ideal coordinate bijection (`peelEquiv a d`):**
    `L(F(a, 2, 2, d)) ≃ PeelCoord a d`, where a coordinate `(a', w)` consists of an ideal
@@ -25,10 +24,15 @@ the reviewer's Step 3 repair from `docs/shadow/round20/R20-3/review/review.md:17
    Yields exact ideal counts `|L(F(a, 2, 2, d))| = 5ad + 7a + 7d + 10` and
    `|L(F(k, 2, 2, k))| = 5k² + 14k + 10`.
 2. **Repaired Hook-Grid Decomposition (`WChain.allHooks`):**
-   Over any saturated chain `c` of length `q + 1` in `W` with height function `hi t = a + [c_t ∈ W1]`
+   Over a saturated chain `c` of length `q + 1` in `W` with height function `hi t = a + [c_t ∈ W1]`
    and base height `H = hi 0` (so `H = a + 1` whenever `c_0 ∈ W1`, providing the extra hook
    `i = a + 1` needed for `S1, S2` when `d ≥ a + 2`), hooks `i = 0, ..., min H q` partition
-   `{(a', t) | t ≤ q ∧ a' ≤ hi t}` cleanly via the unique hook-index map `i = min a' (q - t)`.
+   `{(a', t) | t ≤ q ∧ a' ≤ hi t}` via the unique hook-index map `i = min a' (q - t)` **provided**
+   `c` satisfies the hook-coverage condition `WChain.HookCoverCond a`
+   (`∀ t ≤ q, H < hi t → q - t ≤ H`, i.e., `q - t ≤ H` whenever the grid height exceeds `H`),
+   as explicitly required by `allHooks_covers`. Each concrete chain family in the partition of `W`
+   (`X, Y, Z, S1, S2` for `d ≥ 2`; `X, Y, S` for `d = 1`) discharges `HookCoverCond a` before
+   applying `allHooks_covers` via `build_peel_bcd`.
    We also explicitly prove `unrepaired_step3_misses_point`: omitting `i = a + 1` on `S1`
    misses `(a + 1, (0, Core.cVM1))` whenever `d ≥ a + 2`.
 3. **Complete Partition of `W` (`X, Y, Z, S1, S2` for `d ≥ 2`; `X, Y, S` for `d = 1`)**
@@ -2046,7 +2050,7 @@ theorem exists_bcd_F_1221 :
     exact hsum7
   exact ⟨cd, hbcd, hbcd.isNCD⟩
 
-/-- **Headline All-`(a, d)` Repaired Peel Nested-BCD Theorem (`R20-3-2` / `ERRATA.md` #2):**
+/-- **Headline All-`(a, d)` Repaired Peel Nested-BCD Theorem (all `(a, d)` family):**
 every four-part fence `F(a, 2, 2, d)` (`a ≥ 1, d ≥ 1`) admits a bottom-interlacing, nested
 chain decomposition (BCD and NCD), settling Conjecture 1.5 unconditionally for the entire
 infinite two-parameter family. -/
@@ -2070,7 +2074,7 @@ theorem exists_bcd_and_ncd_F_a22d (a d : ℕ) (ha : 1 ≤ a) (hd : 1 ≤ d) :
       subst hd1
       exact exists_bcd_F_1221
 
-/-- **Symmetric Four-Part Family Corollary (`R20-3-2`):**
+/-- **Symmetric Four-Part Family Corollary (all `(a, d)` family):**
 every fence `F(k, 2, 2, k)` (`k ≥ 1`) admits a nested BCD. -/
 theorem exists_bcd_and_ncd_F_k22k (k : ℕ) (hk : 1 ≤ k) :
     ∃ cd : ChainDecomp (fencePoset [k, 2, 2, k]), IsBCD cd ∧ IsNCD cd :=

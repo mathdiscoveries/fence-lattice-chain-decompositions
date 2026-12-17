@@ -13,6 +13,7 @@ rev = "v4.35.0"
 
 [[lean_lib]]
 name = "FenceLexCounterexample"
+globs = ["FenceLexCounterexample", "FenceLexCounterexample.+"]
 
 [[lean_lib]]
 name = "Challenge"

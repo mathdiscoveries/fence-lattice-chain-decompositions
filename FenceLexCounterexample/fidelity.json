@@ -1,0 +1,858 @@
+{
+  "schema_version": 2,
+  "sources_sha256": "f98b87becdebb1c27bf644cafa37f02de3cb53e5345d4f4de726966834fc9a64",
+  "claims": [
+    {
+      "claim_id": "thm_head_mode1",
+      "informal_statement": "For every bijection `L : Fin 10 ≃ Fin 10` that is a linear extension of `headFence`, the Mode-1 lexicographic chain decomposition `lcd .mode1 headFence L` satisfies none of `IsSCD`, `IsBCD`, `IsTCD`, or `IsNCD`.",
+      "lean_theorem": "FenceLexCounterexample.headFence_refutation_mode1",
+      "lean_statement_sha256": "7b09569c8f1a518371749de3d6ae91a79b138d27dfe8e1075a620750d7c5f202",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.headFence_refutation_mode1_nonvacuous"
+    },
+    {
+      "claim_id": "thm_head_mode2",
+      "informal_statement": "For every bijection `L : Fin 10 ≃ Fin 10` that is a linear extension of `headFence`, the Mode-2 lexicographic chain decomposition `lcd .mode2 headFence L` satisfies none of `IsSCD`, `IsBCD`, `IsTCD`, or `IsNCD`.",
+      "lean_theorem": "FenceLexCounterexample.headFence_refutation_mode2",
+      "lean_statement_sha256": "72311288f6ee2465df654ec8f43a6f4b30f7725b2114ffdfad3459c2f7d91429",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.headFence_refutation_mode1_nonvacuous"
+    },
+    {
+      "claim_id": "prop_head_witness",
+      "informal_statement": "For the explicit labeling `headWitnessLabeling` of `headFence`, `lcd .mode1 headFence headWitnessLabeling` is both an SCD and an NCD, and has `19` chains. (The companion theorem `headWitness_not_linearExtension` verifies that `headWitnessLabeling` is not a linear extension of `headFence`.)",
+      "lean_theorem": "FenceLexCounterexample.headWitness_mode1_scd_ncd",
+      "lean_statement_sha256": "24b2a23b7447fffaae17a18ef6fbce3844944f35cd3f3fce5756baf7901ef48f",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "thm_peel_a22d",
+      "informal_statement": "For all natural numbers `a ≥ 1` and `d ≥ 1`, there exists a chain decomposition `cd : ChainDecomp (fencePoset [a, 2, 2, d])` that is both a BCD and an NCD.",
+      "lean_theorem": "FenceLexCounterexample.exists_bcd_and_ncd_F_a22d",
+      "lean_statement_sha256": "0eba41bd96ace9e3dbb0a07b9dc9cc3b906996fe4e5dc3e6815616b3bba2917c",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.exists_bcd_and_ncd_F_a22d_nonvacuous"
+    },
+    {
+      "claim_id": "lem_mode_reversal",
+      "informal_statement": "For any natural number `n`, any bijection `L : Fin n ≃ Fin n`, and any two subsets `s, t : Finset (Fin n)` with `s.card = t.card`, `lexIncLT L s t ↔ lexWordLT L t s`.",
+      "lean_theorem": "FenceLexCounterexample.lexIncLT_iff_lexWordLT_rev_of_card_eq",
+      "lean_statement_sha256": "ce9ed52a02440d04eed3bafb73fb73d3cbb7b272a2c361b2e1123ed2d13ec8a3",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.lexIncLT_iff_lexKey_gt_of_card_eq_nonvacuous"
+    },
+    {
+      "claim_id": "lem_sym_collapse",
+      "informal_statement": "Let `P : FinPoset V` on a finite decidable type `V` satisfy `HasSymmetricRanks P`, and let `m : ℕ` satisfy `2 * m = Fintype.card V` and `rankCount P r < rankCount P m` for all `r ≤ Fintype.card V` with `r ≠ m`. Then for every `cd : ChainDecomp P`, `IsNCD cd ↔ IsSCD cd`. (The companion theorems `isBCD_iff_isSCD_of_symmetric_ranks` and `isTCD_iff_isSCD_of_symmetric_ranks` state the BCD and TCD equivalences under `HasSymmetricRanks P` alone.)",
+      "lean_theorem": "FenceLexCounterexample.isNCD_iff_isSCD_of_symmetric_peak",
+      "lean_statement_sha256": "80c6faa96852f3c0cd89791334d2829b52b36b49bd8d762886719e3d89f2853f",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.isNCD_iff_isSCD_of_symmetric_peak_nonvacuous"
+    },
+    {
+      "claim_id": "prop_f3223_sep",
+      "informal_statement": "For `f3223Fence = fencePoset [3, 2, 2, 3]`: (1) `Fintype.card (OrderIdeal f3223Fence) = 97`; (2) `Fintype.card { L : Fin 11 ≃ Fin 11 // IsLinearExtension f3223Fence L } = 12000`; (3) for every linear extension `L` of `f3223Fence`, `¬ IsBCD (lcd .mode1 f3223Fence L)`; (4) the number of linear extensions `L` of `f3223Fence` with `IsBCD (lcd .mode2 f3223Fence L)` is `598`; (5) `f3223Mode2Labeling` is a linear extension of `f3223Fence`, and `lcd .mode2 f3223Fence f3223Mode2Labeling` is a BCD and an NCD with `16` chains.",
+      "lean_theorem": "FenceLexCounterexample.paper_prop_f3223_sep",
+      "lean_statement_sha256": "7b50f51ab774f9e83383b2d465c328548df5b752fc4dfa5aa54fb4c2f701b4dc",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "prop_census_n10_diag",
+      "informal_statement": "The following conjunction holds: (1) `allCompsN2_10.length = 511`, `mode2FailsN10.length = 13`, and the counts of entries in `mode2FailsN10` with `α.sum + 1 ≤ 7`, `= 8`, `= 9`, `= 10` are `0`, `1`, `2`, `10` respectively; (2) `Fintype.card (OrderIdeal (fencePoset [1, 2, 1, 2, 1])) = 45`; (3) for every positive-part composition `α` with `1 ≤ α.sum ≤ 9`, `fencePoset α` admits a linear extension `L` whose Mode-1 LCD satisfies `kTheorem12Goal α` iff `α ≠ [2, 1, 1, 1, 1, 1, 2]`; (4) for every positive-part composition `α` with `1 ≤ α.sum ≤ 9`, `fencePoset α` admits a linear extension `L` whose Mode-2 LCD satisfies `kTheorem12Goal α` iff `α ∉ mode2FailsN10`; (5) every linear extension `L` of `headFence` has `2 ≤ headOffCenterCount (lcd .mode1 headFence L)`, and exactly `22` linear extensions have `headOffCenterCount = 2`; (6) over all linear extensions `L` of `headFence`, the histograms of `headOffCenterCount (lcd .mode1 headFence L)` for `j < 23` and `(lcd .mode1 headFence L).chains.length` for `j < 27` match `headOffHistExpected` and `headChainHistExpected` respectively, and `7484` linear extensions satisfy `headFirstOffIs18 = true`; (7) `(kComps 10).length = 512`, `mode1FailsN11.length = 13`, and `mode2FailsN11.length = 27`; (8) every positive-part composition `α` with `α.sum = 10` and `α ∉ mode1FailsN11` admits a linear extension whose Mode-1 LCD satisfies `kTheorem12Goal α`; (9) every positive-part composition `α` with `α.sum = 10` and `α ∉ mode2FailsN11` admits a linear extension whose Mode-2 LCD satisfies `kTheorem12Goal α`; (10) `Fintype.card (OrderIdeal f311113Fence) = 106`, `Fintype.card { L : Fin 11 ≃ Fin 11 // IsLinearExtension f311113Fence L } = 19392`, and no linear extension of `f311113Fence` gives a Mode-1 BCD.",
+      "lean_theorem": "FenceLexCounterexample.paper_prop_census_n10_diag",
+      "lean_statement_sha256": "28f3e342c024ebfe6fa3505b829a00cff580807e924e403815636bb25467c281",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "prop_census_n11_exact",
+      "informal_statement": "The following conjunction holds: (1) `(kComps 10).length = 512`, `mode1FailsN11.length = 13`, and `mode2FailsN11.length = 27`; (2) every positive-part composition `α` with `α.sum = 10` and `α ∉ mode1FailsN11` admits a linear extension whose Mode-1 LCD satisfies `kTheorem12Goal α`; (3) every positive-part composition `α` with `α.sum = 10` and `α ∉ mode2FailsN11` admits a linear extension whose Mode-2 LCD satisfies `kTheorem12Goal α`; (4) no linear extension of `f3223Fence` gives a Mode-1 BCD; and (5) no linear extension of `f311113Fence` gives a Mode-1 BCD. (This is strictly the Lean-verified part of Proposition 9; the external census logs confirming the remaining 11 unnamed Mode-1 and 27 Mode-2 failures at `n = 11` are not part of this Lean statement.)",
+      "lean_theorem": "FenceLexCounterexample.paper_prop_census_n11_partial",
+      "lean_statement_sha256": "bb03238f58cc5ea18af44d0aa38b651c0497d9befb7b55609be4d6400ebe57dd",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "OrderIdeal.ext",
+      "informal_statement": "For any type `V`, `P : FinPoset V`, and two order ideals `I, J : OrderIdeal P`, if `I.carrier = J.carrier` then `I = J`.",
+      "lean_theorem": "FenceLexCounterexample.OrderIdeal.ext",
+      "lean_statement_sha256": "6631c54285278a7e18b349ac24e358c1bc4d886549a87d877b521c17bbbb5253",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.orderIdeal_ext_nonvacuous"
+    },
+    {
+      "claim_id": "fenceLe_iff_fenceLeBool",
+      "informal_statement": "For any `α : List ℕ` and `u v : Fin (α.sum + 1)`, `fenceLe α u v ↔ fenceLeBool α u v = true`.",
+      "lean_theorem": "FenceLexCounterexample.fenceLe_iff_fenceLeBool",
+      "lean_statement_sha256": "692334ea0a40ad01aebf7ab3bf89eb9fd6d05fefbf0ebe6b0bd4380489c3e5c9",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.fenceLe_iff_fenceLeBool_nonvacuous"
+    },
+    {
+      "claim_id": "fenceLe_refl",
+      "informal_statement": "For any `α : List ℕ` and `u : Fin (α.sum + 1)`, `fenceLe α u u`.",
+      "lean_theorem": "FenceLexCounterexample.fenceLe_refl",
+      "lean_statement_sha256": "7e9828b65c6e8215e8eb616e21718c59749cdfd8af544a2f437abe0da920ce89",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.fenceLe_refl_nonvacuous"
+    },
+    {
+      "claim_id": "fenceLe_antisymm",
+      "informal_statement": "For any `α : List ℕ` and `u v : Fin (α.sum + 1)`, `fenceLe α u v → fenceLe α v u → u = v`.",
+      "lean_theorem": "FenceLexCounterexample.fenceLe_antisymm",
+      "lean_statement_sha256": "a05059f42634b61fdc643c636fcf086b67033524c0989e5e235b3a0233bb4e21",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.fenceLe_antisymm_nonvacuous"
+    },
+    {
+      "claim_id": "fenceLe_trans",
+      "informal_statement": "For any `α : List ℕ` and `u v w : Fin (α.sum + 1)`, `fenceLe α u v → fenceLe α v w → fenceLe α u w`.",
+      "lean_theorem": "FenceLexCounterexample.fenceLe_trans",
+      "lean_statement_sha256": "b4e5c4b0d4ab88bd9214e572f5581040c4c89fd8c3ab49e49e074c5d8b260643",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.fenceLe_trans_nonvacuous"
+    },
+    {
+      "claim_id": "pickLexMin_mem",
+      "informal_statement": "For any `n : ℕ`, `P : FinPoset (Fin n)`, `mode : LexMode`, `L : Fin n ≃ Fin n`, and nonempty `S : Finset (OrderIdeal P)`, `pickLexMin mode L S hS ∈ S`.",
+      "lean_theorem": "FenceLexCounterexample.pickLexMin_mem",
+      "lean_statement_sha256": "9ac4685b5bb2a05057ef48594d5de0478b167571d6699448a48f6aff7533de2c",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.pickLexMin_mem_nonvacuous"
+    },
+    {
+      "claim_id": "extendChain_spec",
+      "informal_statement": "For any `n : ℕ`, `P : FinPoset (Fin n)`, `mode : LexMode`, `L : Fin n ≃ Fin n`, `cur : OrderIdeal P`, and `left : Finset (OrderIdeal P)` with `cur ∉ left`, letting `res := extendChain mode P L cur left`: `res.1 ≠ []`, `res.1.head? = some cur`, `IsAdjacentRel (Covers P) res.1`, `res.2 ⊆ left`, every ideal in `res.1` is not in `res.2`, and for every ideal `I`, `I = cur ∨ I ∈ left ↔ I ∈ res.1 ∨ I ∈ res.2`.",
+      "lean_theorem": "FenceLexCounterexample.extendChain_spec",
+      "lean_statement_sha256": "5b6a7d363727065816ebe90ac977b226560185d4922c3cb7e25a568facd6aff1",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.extendChain_spec_nonvacuous"
+    },
+    {
+      "claim_id": "exists_mem_minRank",
+      "informal_statement": "For any `P : FinPoset V` and nonempty `left : Finset (OrderIdeal P)`, the subset of ideals in `left` attaining `minRank left h` is nonempty.",
+      "lean_theorem": "FenceLexCounterexample.exists_mem_minRank",
+      "lean_statement_sha256": "d4b1e85ea15983f3b214d08df7a9a29fbdfdbfbbe2593e23081430a2d6dae525",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.exists_mem_minRank_nonvacuous"
+    },
+    {
+      "claim_id": "lcdAux_spec",
+      "informal_statement": "For any `n : ℕ`, `P : FinPoset (Fin n)`, `mode : LexMode`, `L : Fin n ≃ Fin n`, and `left : Finset (OrderIdeal P)`, letting `cs := lcdAux mode P L left`: the chains in `cs` are pairwise disjoint as sets of ideals, and for every `I : OrderIdeal P`, `I ∈ left ↔ ∃ c ∈ cs, I ∈ c.elems`.",
+      "lean_theorem": "FenceLexCounterexample.lcdAux_spec",
+      "lean_statement_sha256": "e2e2c66f6fdbc2ba4981374f6b236671f04e77445f69046306aba4e0e61e1737",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.lcdAux_spec_nonvacuous"
+    },
+    {
+      "claim_id": "headWitness_not_linearExtension",
+      "informal_statement": "`headWitnessLabeling` is not a linear extension of `headFence`.",
+      "lean_theorem": "FenceLexCounterexample.headWitness_not_linearExtension",
+      "lean_statement_sha256": "4d5719958177fcdc9a4a8e379c6a8a27bfe16cab041c1efba9d3629a65c3b6a9",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "exists_bcd_and_ncd_F_k22k",
+      "informal_statement": "For every natural number `k ≥ 1`, there exists a chain decomposition of `fencePoset [k, 2, 2, k]` that is both a BCD and an NCD.",
+      "lean_theorem": "FenceLexCounterexample.exists_bcd_and_ncd_F_k22k",
+      "lean_statement_sha256": "db91a1a344bd668a7703a7e3f97800fca0d810045118f47505f3a79a4b269585",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.exists_bcd_and_ncd_F_k22k_nonvacuous"
+    },
+    {
+      "claim_id": "exists_bcd_F_a22d_ge2",
+      "informal_statement": "For all natural numbers `a ≥ 2` and `d ≥ 2`, there exists a chain decomposition of `fencePoset [a, 2, 2, d]` that is both a BCD and an NCD.",
+      "lean_theorem": "FenceLexCounterexample.exists_bcd_F_a22d_ge2",
+      "lean_statement_sha256": "6ebcef3e0251ca856565d4051c943cadf538db7ebced6f639a5089fd763118c4",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.exists_bcd_F_a22d_ge2_nonvacuous"
+    },
+    {
+      "claim_id": "exists_bcd_F_a221",
+      "informal_statement": "For every natural number `a ≥ 2`, there exists a chain decomposition of `fencePoset [a, 2, 2, 1]` that is both a BCD and an NCD.",
+      "lean_theorem": "FenceLexCounterexample.exists_bcd_F_a221",
+      "lean_statement_sha256": "2ac888992b2c32cc84377b92c323feea8641a9d95fff90ea07a0753bbccbcf59",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.exists_bcd_F_a221_nonvacuous"
+    },
+    {
+      "claim_id": "exists_bcd_F_1221",
+      "informal_statement": "There exists a chain decomposition of `fencePoset [1, 2, 2, 1]` that is both a BCD and an NCD.",
+      "lean_theorem": "FenceLexCounterexample.exists_bcd_F_1221",
+      "lean_statement_sha256": "5c3b727a0b4d02f252cf90c8e0081f994b9d30608232b86302e4f719765390fd",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "card_orderIdeal_F_a22d",
+      "informal_statement": "For all natural numbers `a` and `d`, `Fintype.card (OrderIdeal (fencePoset [a, 2, 2, d])) = 5 * a * d + 7 * a + 7 * d + 10`.",
+      "lean_theorem": "FenceLexCounterexample.card_orderIdeal_F_a22d",
+      "lean_statement_sha256": "884dfc09e68179c2b9ea30652bafeedb05ee98d2271d336724f08a04544952ea",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.card_orderIdeal_F_a22d_nonvacuous"
+    },
+    {
+      "claim_id": "card_orderIdeal_F_k22k",
+      "informal_statement": "For every natural number `k`, `Fintype.card (OrderIdeal (fencePoset [k, 2, 2, k])) = 5 * k ^ 2 + 14 * k + 10`.",
+      "lean_theorem": "FenceLexCounterexample.card_orderIdeal_F_k22k",
+      "lean_statement_sha256": "11eeb37c0c8aa9aef01a7fdd300f3c0a051b14de1c75b1316681630062de6fc3",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.card_orderIdeal_F_k22k_nonvacuous"
+    },
+    {
+      "claim_id": "isBCD_iff_isSCD_of_symmetric_ranks",
+      "informal_statement": "For any finite decidable `V`, `P : FinPoset V` satisfying `HasSymmetricRanks P`, and `cd : ChainDecomp P`, `IsBCD cd ↔ IsSCD cd`.",
+      "lean_theorem": "FenceLexCounterexample.isBCD_iff_isSCD_of_symmetric_ranks",
+      "lean_statement_sha256": "c284a78835c4e96e8f4dc7db943330eb5cf5cb6dcba70bbaf7216cc732f46a8f",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.isBCD_iff_isSCD_of_symmetric_ranks_nonvacuous"
+    },
+    {
+      "claim_id": "isTCD_iff_isSCD_of_symmetric_ranks",
+      "informal_statement": "For any finite decidable `V`, `P : FinPoset V` satisfying `HasSymmetricRanks P`, and `cd : ChainDecomp P`, `IsTCD cd ↔ IsSCD cd`.",
+      "lean_theorem": "FenceLexCounterexample.isTCD_iff_isSCD_of_symmetric_ranks",
+      "lean_statement_sha256": "41558d66e6af70ece64f1c111271e4a428f320f0a1ff731347d7fa72146afae6",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.isBCD_iff_isSCD_of_symmetric_ranks_nonvacuous"
+    },
+    {
+      "claim_id": "f3223_refutation_mode1",
+      "informal_statement": "For every linear extension `L` of `f3223Fence`, `¬ IsBCD (lcd .mode1 f3223Fence L)`.",
+      "lean_theorem": "FenceLexCounterexample.f3223_refutation_mode1",
+      "lean_statement_sha256": "38601aa4a407cd7231ec59fa78b33ecae5c3cb15ff27b46b4fdd883b8bc58794",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.f3223_refutation_mode1_nonvacuous"
+    },
+    {
+      "claim_id": "f3223_mode2_bcd_count",
+      "informal_statement": "Exactly `598` linear extensions `L` of `f3223Fence` satisfy `IsBCD (lcd .mode2 f3223Fence L)`.",
+      "lean_theorem": "FenceLexCounterexample.f3223_mode2_bcd_count",
+      "lean_statement_sha256": "64ec5dc79be016bd6789ac285ea71d5289f8eeef730862fbf28e6f94716afdcf",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "f3223Mode2_isLinearExtension",
+      "informal_statement": "`f3223Mode2Labeling` is a linear extension of `f3223Fence`.",
+      "lean_theorem": "FenceLexCounterexample.f3223Mode2_isLinearExtension",
+      "lean_statement_sha256": "a85ec244668125c842944bd3c24be56ff541539565e3b24d0ab25889b7ef6fe5",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.f3223Mode2_isLinearExtension_nonvacuous"
+    },
+    {
+      "claim_id": "f3223Mode2_bcd_ncd",
+      "informal_statement": "`lcd .mode2 f3223Fence f3223Mode2Labeling` is a BCD and an NCD with `16` chains.",
+      "lean_theorem": "FenceLexCounterexample.f3223Mode2_bcd_ncd",
+      "lean_statement_sha256": "6f6756c557f3435685a00a6b32953959922d3f854ceaaa768bc5d03f19b082f3",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "f3223R3_not_linearExtension",
+      "informal_statement": "`f3223R3Labeling` is not a linear extension of `f3223Fence`.",
+      "lean_theorem": "FenceLexCounterexample.f3223R3_not_linearExtension",
+      "lean_statement_sha256": "198e4746745f3edfb9b876ee390ea0472c0db74d169749498af04e77a76809d7",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "f3223R3_mode1_bcd_ncd",
+      "informal_statement": "`lcd .mode1 f3223Fence f3223R3Labeling` is a BCD and an NCD with `16` chains.",
+      "lean_theorem": "FenceLexCounterexample.f3223R3_mode1_bcd_ncd",
+      "lean_statement_sha256": "1b3cb9416b287c86ea5f2fde4cd592cea4c086991cca000d3bef03db40230775",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "card_orderIdeal_f3223",
+      "informal_statement": "`Fintype.card (OrderIdeal f3223Fence) = 97`.",
+      "lean_theorem": "FenceLexCounterexample.card_orderIdeal_f3223",
+      "lean_statement_sha256": "d8ad4ba97d8591447b032e2928c581a357130127c77dea869d5fc922277e8c29",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "rankCount_f3223",
+      "informal_statement": "For every `r ≤ 11`, `rankCount f3223Fence r = ([1, 3, 7, 12, 15, 16, 15, 12, 8, 5, 2, 1] : List ℕ).getD r 0`.",
+      "lean_theorem": "FenceLexCounterexample.rankCount_f3223",
+      "lean_statement_sha256": "8358c9175839e21fe7f3d55bfb6b70457fc2cb8148ae3e89df8a82dd3276a377",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.rankCount_f3223_nonvacuous"
+    },
+    {
+      "claim_id": "card_linearExtension_f3223",
+      "informal_statement": "`Fintype.card { L : Fin 11 ≃ Fin 11 // IsLinearExtension f3223Fence L } = 12000`.",
+      "lean_theorem": "FenceLexCounterexample.card_linearExtension_f3223",
+      "lean_statement_sha256": "3e78f7ac513d0fc97c466ddceada353819fa0f4a15990836bfbcbffa3dd7a5c5",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "census_counts_n2_10",
+      "informal_statement": "`allCompsN2_10.length = 511`, `mode2FailsN10.length = 13`, and the counts of entries in `mode2FailsN10` with `α.sum + 1 ≤ 7`, `= 8`, `= 9`, `= 10` are `0`, `1`, `2`, `10`.",
+      "lean_theorem": "FenceLexCounterexample.census_counts_n2_10",
+      "lean_statement_sha256": "d4d14d5969a2ef948330c7d166056343c2a39c1dff9844296441f0f5e6b1fa48",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "card_orderIdeal_f12121",
+      "informal_statement": "`Fintype.card (OrderIdeal (fencePoset [1, 2, 1, 2, 1])) = 45`.",
+      "lean_theorem": "FenceLexCounterexample.card_orderIdeal_f12121",
+      "lean_statement_sha256": "4bef05d2d4bc36786e73a967350e02ae4c289854fb51d2eb9b948456f500e18d",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "census_mode1_n2_10",
+      "informal_statement": "For every composition `α : List ℕ` with `∀ a ∈ α, 1 ≤ a` and `1 ≤ α.sum ≤ 9`, `fencePoset α` admits a linear extension `L` with `SatisfiesGoal (kTheorem12Goal α) (lcd .mode1 (fencePoset α) L)` iff `α ≠ [2, 1, 1, 1, 1, 1, 2]`.",
+      "lean_theorem": "FenceLexCounterexample.census_mode1_n2_10",
+      "lean_statement_sha256": "96418c21c33e275c604f5eba658d65ce6ab7a92461ebb42dccf12302dd1835f7",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.census_mode1_n2_10_nonvacuous"
+    },
+    {
+      "claim_id": "census_mode2_n2_10",
+      "informal_statement": "For every composition `α : List ℕ` with `∀ a ∈ α, 1 ≤ a` and `1 ≤ α.sum ≤ 9`, `fencePoset α` admits a linear extension `L` with `SatisfiesGoal (kTheorem12Goal α) (lcd .mode2 (fencePoset α) L)` iff `α ∉ mode2FailsN10`.",
+      "lean_theorem": "FenceLexCounterexample.census_mode2_n2_10",
+      "lean_statement_sha256": "6cd50bb9e21cbeb0eb0b8e22c480e52dd720abb6ea1b3de1d34ea8b3342b6b5c",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.census_mode1_n2_10_nonvacuous"
+    },
+    {
+      "claim_id": "m2f01_refutation_mode2",
+      "informal_statement": "For every linear extension `L` of `fencePoset [1, 2, 1, 2, 1]`, `lcd .mode2 (fencePoset [1, 2, 1, 2, 1]) L` does not satisfy `kTheorem12Goal [1, 2, 1, 2, 1]`.",
+      "lean_theorem": "FenceLexCounterexample.m2f01_refutation_mode2",
+      "lean_statement_sha256": "60ef4f0124bf2fef5c0529d8e5f4126b320e38197bb39798afca9d1bfc998334",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.m2f01_refutation_mode2_nonvacuous"
+    },
+    {
+      "claim_id": "m2f02_refutation_mode2",
+      "informal_statement": "For every linear extension `L` of `fencePoset [1, 2, 1, 3, 1]`, `lcd .mode2 (fencePoset [1, 2, 1, 3, 1]) L` does not satisfy `kTheorem12Goal [1, 2, 1, 3, 1]`.",
+      "lean_theorem": "FenceLexCounterexample.m2f02_refutation_mode2",
+      "lean_statement_sha256": "d0fb65d51b1703af94d249a91fbd4a9aff71507ac485d1415f65cb3365353548",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.m2f02_refutation_mode2_nonvacuous"
+    },
+    {
+      "claim_id": "m2f03_refutation_mode2",
+      "informal_statement": "For every linear extension `L` of `fencePoset [1, 3, 1, 2, 1]`, `lcd .mode2 (fencePoset [1, 3, 1, 2, 1]) L` does not satisfy `kTheorem12Goal [1, 3, 1, 2, 1]`.",
+      "lean_theorem": "FenceLexCounterexample.m2f03_refutation_mode2",
+      "lean_statement_sha256": "81e801e125c1bffe844598202b978cbd2b0d2065c2a2b5d2671249d3898c9d6f",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.m2f03_refutation_mode2_nonvacuous"
+    },
+    {
+      "claim_id": "m2f04_refutation_mode2",
+      "informal_statement": "For every linear extension `L` of `fencePoset [1, 2, 1, 4, 1]`, `lcd .mode2 (fencePoset [1, 2, 1, 4, 1]) L` does not satisfy `kTheorem12Goal [1, 2, 1, 4, 1]`.",
+      "lean_theorem": "FenceLexCounterexample.m2f04_refutation_mode2",
+      "lean_statement_sha256": "81bccb58267b759b06f11d4da8e51163870e02e59f096030a7ec4feb0b2058cd",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.m2f04_refutation_mode2_nonvacuous"
+    },
+    {
+      "claim_id": "m2f05_refutation_mode2",
+      "informal_statement": "For every linear extension `L` of `fencePoset [1, 4, 1, 2, 1]`, `lcd .mode2 (fencePoset [1, 4, 1, 2, 1]) L` does not satisfy `kTheorem12Goal [1, 4, 1, 2, 1]`.",
+      "lean_theorem": "FenceLexCounterexample.m2f05_refutation_mode2",
+      "lean_statement_sha256": "fdd820b7e01d8c198744254ec5f114ff4df0a9cbcb14321d790735674400f458",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.m2f05_refutation_mode2_nonvacuous"
+    },
+    {
+      "claim_id": "m2f06_refutation_mode2",
+      "informal_statement": "For every linear extension `L` of `fencePoset [1, 3, 1, 3, 1]`, `lcd .mode2 (fencePoset [1, 3, 1, 3, 1]) L` does not satisfy `kTheorem12Goal [1, 3, 1, 3, 1]`.",
+      "lean_theorem": "FenceLexCounterexample.m2f06_refutation_mode2",
+      "lean_statement_sha256": "e5c964a2b722d4b36d9f409eb72ccc9a014f91c54536d00f8b57e143e1ef28c3",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.m2f06_refutation_mode2_nonvacuous"
+    },
+    {
+      "claim_id": "m2f07_refutation_mode2",
+      "informal_statement": "For every linear extension `L` of `fencePoset [1, 2, 3, 2, 1]`, `lcd .mode2 (fencePoset [1, 2, 3, 2, 1]) L` does not satisfy `kTheorem12Goal [1, 2, 3, 2, 1]`.",
+      "lean_theorem": "FenceLexCounterexample.m2f07_refutation_mode2",
+      "lean_statement_sha256": "818d6e4313d469276cb423e7aa290c08ce4199b918ce21af8cbb1595ce955885",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.m2f07_refutation_mode2_nonvacuous"
+    },
+    {
+      "claim_id": "m2f08_refutation_mode2",
+      "informal_statement": "For every linear extension `L` of `fencePoset [2, 2, 1, 2, 2]`, `lcd .mode2 (fencePoset [2, 2, 1, 2, 2]) L` does not satisfy `kTheorem12Goal [2, 2, 1, 2, 2]`.",
+      "lean_theorem": "FenceLexCounterexample.m2f08_refutation_mode2",
+      "lean_statement_sha256": "190ac21d44ebf58d27ac70bb085243c77309eabccd2c8d85da6bc99e297f943f",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.m2f08_refutation_mode2_nonvacuous"
+    },
+    {
+      "claim_id": "m2f09_refutation_mode2",
+      "informal_statement": "For every linear extension `L` of `fencePoset [1, 1, 1, 3, 1, 1, 1]`, `lcd .mode2 (fencePoset [1, 1, 1, 3, 1, 1, 1]) L` does not satisfy `kTheorem12Goal [1, 1, 1, 3, 1, 1, 1]`.",
+      "lean_theorem": "FenceLexCounterexample.m2f09_refutation_mode2",
+      "lean_statement_sha256": "ad5dc48bc5a72fb6fe92b24f7b0d438f97fcfb5cd89e78be5c09c2fb9aca6d72",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.m2f09_refutation_mode2_nonvacuous"
+    },
+    {
+      "claim_id": "m2f10_refutation_mode2",
+      "informal_statement": "For every linear extension `L` of `fencePoset [1, 1, 1, 2, 1, 2, 1]`, `lcd .mode2 (fencePoset [1, 1, 1, 2, 1, 2, 1]) L` does not satisfy `kTheorem12Goal [1, 1, 1, 2, 1, 2, 1]`.",
+      "lean_theorem": "FenceLexCounterexample.m2f10_refutation_mode2",
+      "lean_statement_sha256": "6effc0fe75d0b704bd7cdfd871a5c690b58888e9aa68215bd1decf61e08b941f",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.m2f10_refutation_mode2_nonvacuous"
+    },
+    {
+      "claim_id": "m2f11_refutation_mode2",
+      "informal_statement": "For every linear extension `L` of `fencePoset [1, 2, 1, 2, 1, 1, 1]`, `lcd .mode2 (fencePoset [1, 2, 1, 2, 1, 1, 1]) L` does not satisfy `kTheorem12Goal [1, 2, 1, 2, 1, 1, 1]`.",
+      "lean_theorem": "FenceLexCounterexample.m2f11_refutation_mode2",
+      "lean_statement_sha256": "89276b1cfcc3e1988889fb2ebb9239302c120e1fb71a4062a5d9841831a81454",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.m2f11_refutation_mode2_nonvacuous"
+    },
+    {
+      "claim_id": "m2f12_refutation_mode2",
+      "informal_statement": "For every linear extension `L` of `fencePoset [1, 2, 1, 1, 1, 2, 1]`, `lcd .mode2 (fencePoset [1, 2, 1, 1, 1, 2, 1]) L` does not satisfy `kTheorem12Goal [1, 2, 1, 1, 1, 2, 1]`.",
+      "lean_theorem": "FenceLexCounterexample.m2f12_refutation_mode2",
+      "lean_statement_sha256": "0fbdd1290e1f52b8fcf89462c242d67ce6c9f9a268591b4056f956d80f9afd96",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.m2f12_refutation_mode2_nonvacuous"
+    },
+    {
+      "claim_id": "headFence_mode1_diagnostics",
+      "informal_statement": "Over the subtype of linear extensions `L` of `headFence`: for every `j < 23`, the number with `headOffCenterCount (lcd .mode1 headFence L.1) = j` equals `headOffHistExpected.getD j 0`; for every `j < 27`, the number with `(lcd .mode1 headFence L.1).chains.length = j` equals `headChainHistExpected.getD j 0`; and the number with `headFirstOffIs18 (lcd .mode1 headFence L.1) = true` equals `7484`.",
+      "lean_theorem": "FenceLexCounterexample.headFence_mode1_diagnostics",
+      "lean_statement_sha256": "fda7ee303397f83eb5a6ce1043ec44df4b7329fdfa6a8c75a39b6b6f089aa31a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "headFence_mode1_at_least_two_off_center",
+      "informal_statement": "Every linear extension `L` of `headFence` satisfies `2 ≤ headOffCenterCount (lcd .mode1 headFence L)`, and exactly `22` linear extensions satisfy `headOffCenterCount (lcd .mode1 headFence L.1) = 2`.",
+      "lean_theorem": "FenceLexCounterexample.headFence_mode1_at_least_two_off_center",
+      "lean_statement_sha256": "a3f5b4384fdf9be03a09184b74af74ca65f0334798e32244eee7a92e8ad8a928",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "census_counts_n11",
+      "informal_statement": "`(kComps 10).length = 512`, `mode1FailsN11.length = 13`, and `mode2FailsN11.length = 27`.",
+      "lean_theorem": "FenceLexCounterexample.census_counts_n11",
+      "lean_statement_sha256": "f630243ba555d8ac212b112d2bfc28d6068654eef372de5dc71394bd895a9d89",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "census_mode1_n11_passing",
+      "informal_statement": "For every composition `α : List ℕ` with `∀ a ∈ α, 1 ≤ a`, `α.sum = 10`, and `α ∉ mode1FailsN11`, there exists a linear extension `L` of `fencePoset α` whose Mode-1 LCD satisfies `kTheorem12Goal α`.",
+      "lean_theorem": "FenceLexCounterexample.census_mode1_n11_passing",
+      "lean_statement_sha256": "cdfcb475384d51396a6e4c77b440bf4c8f06ba20870d28eab0420932ab34a143",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.census_mode1_n11_passing_nonvacuous"
+    },
+    {
+      "claim_id": "census_mode2_n11_passing",
+      "informal_statement": "For every composition `α : List ℕ` with `∀ a ∈ α, 1 ≤ a`, `α.sum = 10`, and `α ∉ mode2FailsN11`, there exists a linear extension `L` of `fencePoset α` whose Mode-2 LCD satisfies `kTheorem12Goal α`.",
+      "lean_theorem": "FenceLexCounterexample.census_mode2_n11_passing",
+      "lean_statement_sha256": "dd5ff7e5f6217495c10df76e34de53d50af053502eb1f9716bc418f50496e02d",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.census_mode2_n11_passing_nonvacuous"
+    },
+    {
+      "claim_id": "card_orderIdeal_f311113",
+      "informal_statement": "`Fintype.card (OrderIdeal f311113Fence) = 106`.",
+      "lean_theorem": "FenceLexCounterexample.card_orderIdeal_f311113",
+      "lean_statement_sha256": "afcc35a29697fe490b3e06522f985436e6a8abaaf55d48d6c6b6aac32dc52fab",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "card_linearExtension_f311113",
+      "informal_statement": "`Fintype.card { L : Fin 11 ≃ Fin 11 // IsLinearExtension f311113Fence L } = 19392`.",
+      "lean_theorem": "FenceLexCounterexample.card_linearExtension_f311113",
+      "lean_statement_sha256": "557d168ed085547990f5147bf1df97e8789c4ad023be37ba6e3dc102747ccaf6",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "f311113_refutation_mode1",
+      "informal_statement": "For every linear extension `L` of `f311113Fence`, `¬ IsBCD (lcd .mode1 f311113Fence L)`.",
+      "lean_theorem": "FenceLexCounterexample.f311113_refutation_mode1",
+      "lean_statement_sha256": "74d5529ac13f8c0784a768247e2e6c8a75532a8ee730bf9b3d16e1e5453ff42d",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.f311113_refutation_mode1_nonvacuous"
+    },
+    {
+      "claim_id": "card_orderIdeal_headFence",
+      "informal_statement": "`Fintype.card (OrderIdeal headFence) = 105`.",
+      "lean_theorem": "FenceLexCounterexample.card_orderIdeal_headFence",
+      "lean_statement_sha256": "d1f358547c025d64c43c4bec6e4784fab90fdfe698b31980dcf30c8dc4c9fe93",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "rankCount_headFence",
+      "informal_statement": "For every `r ≤ 10`, `rankCount headFence r = headRankSeq[r]`.",
+      "lean_theorem": "FenceLexCounterexample.rankCount_headFence",
+      "lean_statement_sha256": "408b05f0cbb71569bd73f71b4816b1e6a7e39c5ee6353be820b2c672795b4a56",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.hasSymmetricRanks_headFence_nonvacuous"
+    },
+    {
+      "claim_id": "hasSymmetricRanks_headFence",
+      "informal_statement": "`HasSymmetricRanks headFence`.",
+      "lean_theorem": "FenceLexCounterexample.hasSymmetricRanks_headFence",
+      "lean_statement_sha256": "4410123546ad80bf978ac5bf8c02f154010503fee034a02b26ee10d701e09858",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.hasSymmetricRanks_headFence_nonvacuous"
+    },
+    {
+      "claim_id": "headFence_unique_peak",
+      "informal_statement": "For every `r ≤ 10` with `r ≠ 5`, `rankCount headFence r < rankCount headFence 5`.",
+      "lean_theorem": "FenceLexCounterexample.headFence_unique_peak",
+      "lean_statement_sha256": "054268120a6916e5152fc04e99bbb1cc34bb3789fe308425b985753752d08d3e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.headFence_unique_peak_nonvacuous"
+    },
+    {
+      "claim_id": "headFence_equiv_cd_classes",
+      "informal_statement": "For every `cd : ChainDecomp headFence`, `(IsBCD cd ↔ IsSCD cd) ∧ (IsTCD cd ↔ IsSCD cd) ∧ (IsNCD cd ↔ IsSCD cd)`.",
+      "lean_theorem": "FenceLexCounterexample.headFence_equiv_cd_classes",
+      "lean_statement_sha256": "8b01ff4a7be7d8dd0d3374b0cd5cc92f816ecd934888042748386bbd35f091f4",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.headFence_equiv_cd_classes_nonvacuous"
+    },
+    {
+      "claim_id": "card_linearExtension_headFence",
+      "informal_statement": "`Fintype.card { L : Fin 10 ≃ Fin 10 // IsLinearExtension headFence L } = 16451`.",
+      "lean_theorem": "FenceLexCounterexample.card_linearExtension_headFence",
+      "lean_statement_sha256": "d395eb08e7339e7c2cbe78e70f92b20c05179da9a2f691969038754f1f88376d",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "card_orderIdeal_f111",
+      "informal_statement": "`Fintype.card (OrderIdeal f111Fence) = 8`.",
+      "lean_theorem": "FenceLexCounterexample.card_orderIdeal_f111",
+      "lean_statement_sha256": "8270fffe027a8b4b131c8eb050e5c5485e1e0b88154d7052ac1f3286308891de",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "rankCount_f111",
+      "informal_statement": "For every `r ≤ 4`, `rankCount f111Fence r = ([1, 2, 2, 2, 1] : List ℕ).getD r 0`.",
+      "lean_theorem": "FenceLexCounterexample.rankCount_f111",
+      "lean_statement_sha256": "3ddb8346cb62960fa121ba937f2117f43bceec5241a8d750d00255343aa6425a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.hasSymmetricRanks_f111_nonvacuous"
+    },
+    {
+      "claim_id": "hasSymmetricRanks_f111",
+      "informal_statement": "`HasSymmetricRanks f111Fence`.",
+      "lean_theorem": "FenceLexCounterexample.hasSymmetricRanks_f111",
+      "lean_statement_sha256": "5eca497573210f89cd06d3242f624f47f90adc8f4df7a664f096acef8a716262",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.hasSymmetricRanks_f111_nonvacuous"
+    },
+    {
+      "claim_id": "card_linearExtension_f111",
+      "informal_statement": "`Fintype.card { L : Fin 4 ≃ Fin 4 // IsLinearExtension f111Fence L } = 5`.",
+      "lean_theorem": "FenceLexCounterexample.card_linearExtension_f111",
+      "lean_statement_sha256": "38abda46a3966446417f6ffe7685cdfcecf1a1f2460fb0f53c85189ca00e7a4c",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "card_mode1_scd_f111",
+      "informal_statement": "Exactly `2` linear extensions `L` of `f111Fence` satisfy `IsSCD (lcd .mode1 f111Fence L)`.",
+      "lean_theorem": "FenceLexCounterexample.card_mode1_scd_f111",
+      "lean_statement_sha256": "056e7ad444c359875bec0b865d70d7cf70fc8ae819bf28ff9982725adcf0c492",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "card_mode2_scd_f111",
+      "informal_statement": "Exactly `4` linear extensions `L` of `f111Fence` satisfy `IsSCD (lcd .mode2 f111Fence L)`.",
+      "lean_theorem": "FenceLexCounterexample.card_mode2_scd_f111",
+      "lean_statement_sha256": "877aef804b49a59201b47f18e9eac6d22a5080c1f7c1f261358da19aa7869e6b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "esExt241_isLinearExtension",
+      "informal_statement": "`esExt241` is a linear extension of `f241Fence`.",
+      "lean_theorem": "FenceLexCounterexample.esExt241_isLinearExtension",
+      "lean_statement_sha256": "2dc21cb4d74b0c5a884a369ed89f9dd86a4f87e3c12384399e5d160b9149fde4",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.esExt241_isLinearExtension_nonvacuous"
+    },
+    {
+      "claim_id": "headFirstExt_isLinearExtension",
+      "informal_statement": "`headFirstExt` is a linear extension of `headFence`.",
+      "lean_theorem": "FenceLexCounterexample.headFirstExt_isLinearExtension",
+      "lean_statement_sha256": "5cf6005e789c7f18270d3d52a02b4c45fb000ac97e390ef4beed7c87ed7a11d8",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.headBestExt_isLinearExtension_nonvacuous"
+    },
+    {
+      "claim_id": "headBestExt_isLinearExtension",
+      "informal_statement": "`headBestExt` is a linear extension of `headFence`.",
+      "lean_theorem": "FenceLexCounterexample.headBestExt_isLinearExtension",
+      "lean_statement_sha256": "b0a2e9aff7e0f6b95334e6f15df31de287e8a27933cff8be4b74114c2dfb2cce",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.headBestExt_isLinearExtension_nonvacuous"
+    },
+    {
+      "claim_id": "headFirstExt_mode1_summary",
+      "informal_statement": "`lcd .mode1 headFence headFirstExt` has `19` chains, of which `4` satisfy `c.botRank + c.topRank ≠ 10`.",
+      "lean_theorem": "FenceLexCounterexample.headFirstExt_mode1_summary",
+      "lean_statement_sha256": "76c25c4bcf0f6081e2c6bd7486fe8fe31f01b3a8d12f21a6d4edcefed64f1be2",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "headBestExt_mode1_summary",
+      "informal_statement": "Letting `ivs` be the list of `(c.botRank, c.topRank)` pairs of `lcd .mode1 headFence headBestExt`: `ivs.length = 19`, `2` pairs satisfy `p.1 + p.2 ≠ 10`, `ivs[16]? = some (4, 5)`, `ivs[17]? = some (5, 6)`, and for every `i < 16`, `ivs[i]?` is `some p` with `p.1 + p.2 = 10`.",
+      "lean_theorem": "FenceLexCounterexample.headBestExt_mode1_summary",
+      "lean_statement_sha256": "0d999eea54dcabcc77cfdb650228c75a99e2185f1b4f85e70201144a7cd80f8c",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "theorem12_interlacing_n2_11",
+      "informal_statement": "For every composition `α : List ℕ` with `∀ a ∈ α, 1 ≤ a` and `1 ≤ α.sum ≤ 10`, `HasGoalInterlacing (fencePoset α) (kTheorem12Goal α)`.",
+      "lean_theorem": "FenceLexCounterexample.theorem12_interlacing_n2_11",
+      "lean_statement_sha256": "54e80922bc44ebbedb608684bd849ce687a85066b2d2e4b995c4459709a4deef",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.theorem12_interlacing_n2_11_nonvacuous"
+    },
+    {
+      "claim_id": "fenceLe_iff_reflTransGen",
+      "informal_statement": "For any `α : List ℕ` and `u v : Fin (α.sum + 1)`, `(fencePoset α).le u v ↔ Relation.ReflTransGen (fenceCoverEdge α) u v`.",
+      "lean_theorem": "FenceLexCounterexample.fenceLe_iff_reflTransGen",
+      "lean_statement_sha256": "055b07f72914e3e48567956fe17bc40ee332881e9006bde67383072775cf0656",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.fenceLe_iff_fenceLeBool_nonvacuous"
+    },
+    {
+      "claim_id": "fence_isLower_iff_coverEdges",
+      "informal_statement": "For any `α : List ℕ` and `s : Finset (Fin (α.sum + 1))`, `s` is downward-closed under `(fencePoset α).le` iff for all `u, v : Fin (α.sum + 1)`, `fenceCoverEdge α u v → v ∈ s → u ∈ s`.",
+      "lean_theorem": "FenceLexCounterexample.fence_isLower_iff_coverEdges",
+      "lean_statement_sha256": "058d412f9915db650334ff270ba32c97ef2776252b467a93225f6e8fe5ddd75c",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.fence_isLower_iff_adj_nonvacuous"
+    },
+    {
+      "claim_id": "fence_isLower_iff_adj",
+      "informal_statement": "For any `α : List ℕ` and `s : Finset (Fin (α.sum + 1))`, `s` is downward-closed under `(fencePoset α).le` iff for every `i < α.sum`, `i + 1 ∈ s → i ∈ s` when `fenceEdgeUp α i = true` and `i ∈ s → i + 1 ∈ s` when `fenceEdgeUp α i = false`.",
+      "lean_theorem": "FenceLexCounterexample.fence_isLower_iff_adj",
+      "lean_statement_sha256": "f0afe6c82d9fcd691cf953f7485e959a72cb56c41e61670035ab1261253c6b88",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.fence_isLower_iff_adj_nonvacuous"
+    },
+    {
+      "claim_id": "covers_iff_exists_insert",
+      "informal_statement": "For any `[DecidableEq V]`, `P : FinPoset V`, and `I, J : OrderIdeal P`, `Covers P I J ↔ ∃ x : V, x ∉ I.carrier ∧ J.carrier = insert x I.carrier`.",
+      "lean_theorem": "FenceLexCounterexample.covers_iff_exists_insert",
+      "lean_statement_sha256": "cfcb08bfc283867b3a788f523e64c8a989930a55d03c7368a76f685ba580d89e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.covers_iff_exists_insert_nonvacuous"
+    },
+    {
+      "claim_id": "lexWordLT_iff_lexKey_lt",
+      "informal_statement": "For any `n : ℕ`, `L : Fin n ≃ Fin n`, and `s, t : Finset (Fin n)`, `lexWordLT L s t ↔ lexKey L s < lexKey L t`.",
+      "lean_theorem": "FenceLexCounterexample.lexWordLT_iff_lexKey_lt",
+      "lean_statement_sha256": "c137258aa65243cd36e4b0beb328f67d7fb43781bf3aa5346247355a7ac23103",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.lexWordLT_iff_lexKey_lt_nonvacuous"
+    },
+    {
+      "claim_id": "lexIncLT_iff_lexKey_gt_of_card_eq",
+      "informal_statement": "For any `n : ℕ`, `L : Fin n ≃ Fin n`, and `s, t : Finset (Fin n)` with `s.card = t.card`, `lexIncLT L s t ↔ lexKey L t < lexKey L s`.",
+      "lean_theorem": "FenceLexCounterexample.lexIncLT_iff_lexKey_gt_of_card_eq",
+      "lean_statement_sha256": "1f4bcae847f121a37b559e4496494fb8633658d91954ae798bb27cb421b5bee9",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.lexIncLT_iff_lexKey_gt_of_card_eq_nonvacuous"
+    },
+    {
+      "claim_id": "lexIncLT_insert_iff",
+      "informal_statement": "For any `n : ℕ`, `L : Fin n ≃ Fin n`, `s : Finset (Fin n)`, and `x₁, x₂ ∉ s`, `lexIncLT L (insert x₁ s) (insert x₂ s) ↔ L x₁ < L x₂`.",
+      "lean_theorem": "FenceLexCounterexample.lexIncLT_insert_iff",
+      "lean_statement_sha256": "97f2670648cad52ae12e26d9cb32867c473023d3aa7b0a919b3df66f32674298",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.lexIncLT_insert_iff_nonvacuous"
+    },
+    {
+      "claim_id": "lexWordLT_insert_iff",
+      "informal_statement": "For any `n : ℕ`, `L : Fin n ≃ Fin n`, `s : Finset (Fin n)`, and `x₁, x₂ ∉ s`, `lexWordLT L (insert x₁ s) (insert x₂ s) ↔ L x₂ < L x₁`.",
+      "lean_theorem": "FenceLexCounterexample.lexWordLT_insert_iff",
+      "lean_statement_sha256": "a4f3e7011439cd4d4f24e2d7cae8a65295a57f88b5d5af5fbc74c1d1aceb7f2b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.lexIncLT_insert_iff_nonvacuous"
+    },
+    {
+      "claim_id": "lexLT_iff_modeKey_lt",
+      "informal_statement": "For any `n : ℕ`, `P : FinPoset (Fin n)`, `mode : LexMode`, `L : Fin n ≃ Fin n`, and `I, J : OrderIdeal P` with `I.rank = J.rank`, `lexLT mode L I J ↔ modeKey mode L I.carrier < modeKey mode L J.carrier`.",
+      "lean_theorem": "FenceLexCounterexample.lexLT_iff_modeKey_lt",
+      "lean_statement_sha256": "0a9438c337298654cfcdbd81499c6e99072431f63d17780d2340e7b1418d5594",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.lexLT_iff_modeKey_lt_nonvacuous"
+    },
+    {
+      "claim_id": "isLinearExtension_iff_lt",
+      "informal_statement": "For any `n : ℕ`, `P : FinPoset (Fin n)`, and `L : Fin n ≃ Fin n`, `IsLinearExtension P L ↔ ∀ x y : Fin n, P.lt x y → L x < L y`.",
+      "lean_theorem": "FenceLexCounterexample.isLinearExtension_iff_lt",
+      "lean_statement_sha256": "fefe5f5c1fb6c7eeebb3ce8cc98c343c139285659bddc2c7ce07155d0f97f999",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.isLinearExtension_iff_lt_nonvacuous"
+    },
+    {
+      "claim_id": "isLinearExtension_fence_iff",
+      "informal_statement": "For any `α : List ℕ` and `L : Fin (α.sum + 1) ≃ Fin (α.sum + 1)`, `IsLinearExtension (fencePoset α) L` iff for every `i < α.sum`, `L i < L (i + 1)` when `fenceEdgeUp α i = true` and `L (i + 1) < L i` when `fenceEdgeUp α i = false`.",
+      "lean_theorem": "FenceLexCounterexample.isLinearExtension_fence_iff",
+      "lean_statement_sha256": "b1fe2bbc8a66809520ce1fd6710ab436a0f61ecfb6312a9aed5dc36559479d7e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": "FenceLexCounterexample.isLinearExtension_fence_iff_nonvacuous"
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "FenceLexCounterexample.HasBottomInterlacingRanks",
+      "kind": "nat_truncating_sub",
+      "status": "nonblocking",
+      "justification": "In the first inequality 2k < n gives k ≤ n. In the second, 2k + 1 < n gives n ≥ 1 and k ≤ n − 1. Both reflected indices therefore use ordinary differences."
+    },
+    {
+      "declaration": "FenceLexCounterexample.HasSymmetricRanks",
+      "kind": "nat_truncating_sub",
+      "status": "nonblocking",
+      "justification": "The universal comparison requires r ≤ |V| before using |V| − r. At the endpoint the reflected rank is exactly zero."
+    },
+    {
+      "declaration": "FenceLexCounterexample.HasTopInterlacingRanks",
+      "kind": "nat_truncating_sub",
+      "status": "nonblocking",
+      "justification": "Both guards imply k ≤ n, so each n − k is an in-range rank. The second guard also keeps k + 1 within the rank range."
+    },
+    {
+      "declaration": "FenceLexCounterexample.MaxLeanKernel.kCompsAux",
+      "kind": "nat_truncating_sub",
+      "status": "nonblocking",
+      "justification": "At remaining sum m + 1, j ranges from zero through m. The chosen part j + 1 lies between one and m + 1, so the residual sum is exact and strictly smaller."
+    },
+    {
+      "declaration": "FenceLexCounterexample.fenceLeBool",
+      "kind": "nat_truncating_sub",
+      "status": "nonblocking",
+      "justification": "The increasing-index branch requires u.val ≤ v.val, and the decreasing-index branch requires the reverse. In an active branch the difference counts exactly the traversed edges. Equal endpoints give a legitimate empty interval."
+    },
+    {
+      "declaration": "FenceLexCounterexample.lexKey",
+      "kind": "nat_truncating_sub",
+      "status": "nonblocking",
+      "justification": "Every summand has x : Fin n and (L x).val < n, so n is positive and the label is at most n − 1. For n = 0 the subset is empty and there are no exponents to evaluate."
+    },
+    {
+      "declaration": "FenceLexCounterexample.modeKey",
+      "kind": "nat_truncating_sub",
+      "status": "nonblocking",
+      "justification": "Bijection of labels gives distinct exponents in the range 0 through n − 1. Their selected powers of two sum to at most 2ⁿ − 1. At n = 0 the sum and its complement are both zero."
+    },
+    {
+      "declaration": "FenceLexCounterexample.pickLexMin",
+      "kind": "junk_value_api",
+      "status": "nonblocking",
+      "justification": "The input carries a nonemptiness proof. The chosen existence witness belongs to that input and minimizes its key. Distinct carriers have distinct bit sums, and bounded complementation preserves distinctness, so the chosen ideal is unique. Greedy comparisons take place within a single rank."
+    }
+  ],
+  "shipped_source_files": 228
+}

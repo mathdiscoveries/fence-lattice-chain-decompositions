@@ -6,7 +6,7 @@
     }
   ],
   "title": "Fence Posets and Lexicographic Chain Decompositions: A 10-Element Counterexample and Nested F(a, 2, 2, d) Chains (Lean 4 Formalization)",
-  "description": "Pure-kernel Lean 4.35 + Mathlib formalization covering 6/7 main results (86%) and all 6/6 abstract claims (100%) unconditionally in pure-kernel Lean 4, plus the Lean upper bounds and two named Mode-1 refutations for the seventh main result (Proposition 9, exact n = 11 census): 88 compared theorems in Challenge.lean / Solution.lean and 514 axiom-audited declarations in the companion verification archive, zero sorry, zero native_decide, standard axioms only. Generated and checked by AI research agents. No human mathematician has yet refereed the proof.",
+  "description": "Pure-kernel Lean 4.35 + Mathlib formalization covering 6/7 main results (86%) and all 6/6 abstract claims (100%) unconditionally in pure-kernel Lean 4, plus Lean-verified n = 11 passing lower bounds (>= 499 Mode-1 and >= 485 Mode-2 passing compositions, equivalently <= 13 and <= 27 failures) and two named Mode-1 refutations for the seventh main result (Proposition 9, exact n = 11 census): 88 compared theorems, 517 declarations explicitly listed in FenceLexCounterexample/Verify.lean (and VerifyDraft2.lean), and 196 separately checked sanity theorems in Sanity.lean; Solution.lean and the audited library contain zero sorry, zero native_decide, and standard axioms only, while Challenge.lean holds the 88 intentional Palomar Comparator sorry placeholders. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
   "upload_type": "software",
   "access_right": "open",
   "license": "apache-2.0",
@@ -20,6 +20,11 @@
     "lexicographic chain decompositions"
   ],
   "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25328849",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
     {
       "identifier": "https://mathdiscoveries.org/results/fence-lattice-chain-decompositions",
       "relation": "isSupplementTo",
@@ -39,7 +44,32 @@
       "identifier": "10.1016/j.disc.2022.113218",
       "relation": "references",
       "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.5281/zenodo.24642604",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.24634000",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2401.15718",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5802/alco.256",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1017/fms.2020.9",
+      "relation": "references",
+      "resource_type": "publication-preprint"
     }
   ],
-  "notes": "Unrefereed. Generated and checked by AI research agents."
+  "notes": "Unrefereed. Generated and checked by AI systems."
 }

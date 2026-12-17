@@ -11,7 +11,7 @@ Authors: Tyler B. Hughes
 
 Extends `FenceLexCounterexample.HeadKernel` (zero Mathlib imports) with general pure-kernel
 checkers for arbitrary rising-first fences `F(α)`:
-1. Exact O(|L(α)|) order-ideal generator `kGenIdeals`, rank bucketing `kByRank`, and
+1. Exact edge-by-edge DP order-ideal generator `kGenIdeals`, rank bucketing `kByRank`, and
    element descriptor generator `kFenceDescs` directly from a composition `α : List Nat`.
 2. Exact Oğuz–Ravichandran Theorem 1.2 target classifier `kTheorem12Goal` and rank-sequence
    interlacing verifier `kCheckInterlacing`.
@@ -94,7 +94,7 @@ def kFenceDescsFromDirs (dirs : List Bool) : List ElemDesc :=
 def kFenceDescs (α : List Nat) : List ElemDesc :=
   kFenceDescsFromDirs (kEdgeDirs α)
 
-/-- One linear-time DP step extending all order ideals along edge `k → k + 1` with `pow = 2^(k+1)`. -/
+/-- One DP step extending all current prefix order ideals along edge `k → k + 1` with `pow = 2^(k+1)`. -/
 def kGenIdealsStep (pow : Nat) (up : Bool) :
     List (Nat × Nat × Bool) → List (Nat × Nat × Bool)
   | [] => []
@@ -111,7 +111,7 @@ def kGenIdealsLoop : List Bool → Nat → List (Nat × Nat × Bool) → List (N
   | [], _, cur => cur
   | up :: rest, pow, cur => kGenIdealsLoop rest (pow * 2) (kGenIdealsStep pow up cur)
 
-/-- Exact list of `(idealMask, rank)` pairs for all order ideals of `fencePoset α` in `O(|L(α)|)`. -/
+/-- Exact list of `(idealMask, rank)` pairs for all order ideals of `fencePoset α` via edge-by-edge DP. -/
 def kGenIdeals (α : List Nat) : List (Nat × Nat) :=
   (kGenIdealsLoop (kEdgeDirs α) 2 [(0, 0, false), (1, 1, true)]).map fun t => (t.1, t.2.1)
 

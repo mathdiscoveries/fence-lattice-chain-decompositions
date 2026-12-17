@@ -1,0 +1,688 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "source_sha256": "fbc40d1593f94c8aa9dba3e693bee904d651d6d02f2185cda98773851f890335",
+      "source_lines": 65,
+      "reader_sha256": "103f103a5ace7bdfbd2fc3e70e6c4a2927ca6766a6c589fb345229cfc79c4059",
+      "reader_lines": 75,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "FenceLexCounterexample/HeadChunks.lean",
+      "source_sha256": "855eb997984db1a3f8edbb887d8e44ff7875ca88c744e2b06fa58d1040b44831",
+      "source_lines": 224,
+      "reader_sha256": "855eb997984db1a3f8edbb887d8e44ff7875ca88c744e2b06fa58d1040b44831",
+      "reader_lines": 224,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "306033532cdd8247a86f52a69c289ba8e207a26961b7bfed99dd578edd548a7e",
+      "dossier_code_sha256": "cecec58715b9ff9716bb8d34280f1026ebe82ee7a54216ec212666eb4c15c8a9",
+      "dossier_doc_slots": [
+        [
+          29,
+          false,
+          "mod_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          131,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FenceLexCounterexample/HeadChunks/M1_01.lean",
+      "source_sha256": "3afdbd7c110016058bfc58dd04feddd85a11c44090fbf04a427904f2b1a98dfe",
+      "source_lines": 19,
+      "reader_sha256": "3afdbd7c110016058bfc58dd04feddd85a11c44090fbf04a427904f2b1a98dfe",
+      "reader_lines": 19,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "09e70b7fbcb054c97253ca8d4c66f182728fe2d824cafe27cb5c0dd9a5f00724",
+      "dossier_code_sha256": "2dad0e15324e47468e6338866b78a5ab98f4f26edf8d66aad859326f61fecaa4",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FenceLexCounterexample/HeadCounterexample.lean",
+      "source_sha256": "db84f2ce831f9a2057a1cb14c3eda5e3cec77588a64a0a89d7f6227ee1ef89b4",
+      "source_lines": 42,
+      "reader_sha256": "db84f2ce831f9a2057a1cb14c3eda5e3cec77588a64a0a89d7f6227ee1ef89b4",
+      "reader_lines": 42,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "b301d0d9a716c0d4d1d7fb9eda5e18353206383d9904da67f05a46cba053de5a",
+      "dossier_code_sha256": "6246fb56edcd144af7e3b807dc46f52b1c2c3631979ddc56716148819de9012d",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FenceLexCounterexample/HeadKernel.lean",
+      "source_sha256": "99f2b21fc8f417bcf4fd408c0b3e00f990790a83d648c78257c82f6b759f8fc3",
+      "source_lines": 201,
+      "reader_sha256": "99f2b21fc8f417bcf4fd408c0b3e00f990790a83d648c78257c82f6b759f8fc3",
+      "reader_lines": 201,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "7a65d8e1d2c96d7484b56b8dde237e6609bb3e9d5a54b69dfe902dd1cf2bd391",
+      "dossier_code_sha256": "dde1ab1a39618a5c4d19dda8c777e1e999ea5dcf5a0125f25c68a5b812a27de3",
+      "dossier_doc_slots": [
+        [
+          1,
+          false,
+          "mod_doc"
+        ],
+        [
+          3,
+          false,
+          "decl_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ],
+        [
+          109,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ],
+        [
+          127,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FenceLexCounterexample/MaxLeanChunks/F311113_M1_Agg.lean",
+      "source_sha256": "3aee76cf30d8c1a499a8836f2e7f0b50dd989660498ff288f03c4a4dfc4e4286",
+      "source_lines": 252,
+      "reader_sha256": "3aee76cf30d8c1a499a8836f2e7f0b50dd989660498ff288f03c4a4dfc4e4286",
+      "reader_lines": 252,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "77dca373a13fdfd1bd9c4629cc844fa17065ea641c7f282122b55ccbbeb9cac5",
+      "dossier_code_sha256": "597aa1902230499c0694f7a3cb612b933dfd82adddf544c64a8cadd5727a5244",
+      "dossier_doc_slots": [
+        [
+          18,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FenceLexCounterexample/MaxLeanChunks/F3223_M1_Agg.lean",
+      "source_sha256": "c0b636a726739251d134c9e8f728b31d028d050e35d8824ebc5e9c138fef5565",
+      "source_lines": 191,
+      "reader_sha256": "c0b636a726739251d134c9e8f728b31d028d050e35d8824ebc5e9c138fef5565",
+      "reader_lines": 191,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "3cf0eecba2557640e2c53f322a279cfcda0995130667eedf906dca398e25e50a",
+      "dossier_code_sha256": "4b9628f2d8342457ed847dcee505fe8bc2a0cc9fc29e68f3dc4f459935efae1d",
+      "dossier_doc_slots": [
+        [
+          13,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FenceLexCounterexample/MaxLeanChunks/F3223_M2Cnt_Agg.lean",
+      "source_sha256": "0232a1de912380d73d7fe3adb356d798746d0701d23074f7f354cd5152b58533",
+      "source_lines": 81,
+      "reader_sha256": "0232a1de912380d73d7fe3adb356d798746d0701d23074f7f354cd5152b58533",
+      "reader_lines": 81,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "a9f7d26dc260abb60f8a245e748469fd891ae1e823e341d9717348657187f1c8",
+      "dossier_code_sha256": "c673f9169f760f5331470150058824320f6776067f27f5802fbc8dc206d79075",
+      "dossier_doc_slots": [
+        [
+          14,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FenceLexCounterexample/MaxLeanChunks/HeadDiag_Agg.lean",
+      "source_sha256": "afe12364b17c0d63914cc86d35194e4e1ee2bc8d023ca0bc1e4710de1a862776",
+      "source_lines": 206,
+      "reader_sha256": "afe12364b17c0d63914cc86d35194e4e1ee2bc8d023ca0bc1e4710de1a862776",
+      "reader_lines": 206,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "c0689c1f04141f5b16b15b829cfecb557a6658f9957233f7ade0d842dfc888ff",
+      "dossier_code_sha256": "64c8d9c489c05b9f1c4073c2d6c3b9c3c6e0006bf37e01d5b3855b80d9401701",
+      "dossier_doc_slots": [
+        [
+          36,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FenceLexCounterexample/MaxLeanChunks/M2F07_Agg.lean",
+      "source_sha256": "4a131607b3d85f2e654256faf8fa4cea60bd6e3208d81721704404fc87771624",
+      "source_lines": 71,
+      "reader_sha256": "4a131607b3d85f2e654256faf8fa4cea60bd6e3208d81721704404fc87771624",
+      "reader_lines": 71,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "e63fefebed6d0b757936f1d9d87a4db96c8fad976d98f8c2224502c07c242ba8",
+      "dossier_code_sha256": "b1f0023fa6a6776a7db92c43f836cb95d26fdbe25bf51050cff916657ca97b37",
+      "dossier_doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FenceLexCounterexample/MaxLeanChunks/M2F08_Agg.lean",
+      "source_sha256": "dbd107196c8cf7d5d1edeee7c13beb13d104a021079db8f683fd6f250377ba21",
+      "source_lines": 55,
+      "reader_sha256": "dbd107196c8cf7d5d1edeee7c13beb13d104a021079db8f683fd6f250377ba21",
+      "reader_lines": 55,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "6286d3d2cd177d2b4ad2f89bbbe830f753a6609af4bf3c2142e8f1d5c061d811",
+      "dossier_code_sha256": "3dc7b74584f602d2a7429182628b82b230bb4eb64ee9513f1ddac23c691a737a",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FenceLexCounterexample/MaxLeanChunks/M2F09_Agg.lean",
+      "source_sha256": "b6c75b9297d2778a1a9c431178cfc743ab9e1eefb6d194f942174857780a3de7",
+      "source_lines": 71,
+      "reader_sha256": "b6c75b9297d2778a1a9c431178cfc743ab9e1eefb6d194f942174857780a3de7",
+      "reader_lines": 71,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "96718624280dd5202de59b23019501d6676573a33fc68d7297f58d8ade2cabdd",
+      "dossier_code_sha256": "7fbdd800bd62bc03aa063b9659b057985ad6cff42257a3442640053c8c5d6cb6",
+      "dossier_doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FenceLexCounterexample/MaxLeanChunks/M2F10_Agg.lean",
+      "source_sha256": "601deb114ad2fef72a1f077a12b42b9e27cbbc90138ae8850438915a6b018869",
+      "source_lines": 133,
+      "reader_sha256": "601deb114ad2fef72a1f077a12b42b9e27cbbc90138ae8850438915a6b018869",
+      "reader_lines": 133,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "2ff1e941de5b54ae3f669cf1cd1889ef4a7e735d8b0a999723fd29a03d6f3e5c",
+      "dossier_code_sha256": "862c70dc198405e7b5d2165d503ddf74d0df75cdb311f98e442cbb7c8fc33626",
+      "dossier_doc_slots": [
+        [
+          18,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FenceLexCounterexample/MaxLeanChunks/M2F11_Agg.lean",
+      "source_sha256": "5edd66335d0f426e88eeeb94698531642561e06e124533e457d0eef84fd4b715",
+      "source_lines": 85,
+      "reader_sha256": "5edd66335d0f426e88eeeb94698531642561e06e124533e457d0eef84fd4b715",
+      "reader_lines": 85,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "c681acd1f6a2cace6d25ddaa854db2c53f2c9d259b3f98d39d27dc37e2c36e77",
+      "dossier_code_sha256": "b148a5b8a616ceed461673e7df11687aca569cbf536f9755ebcf0ed970ed8d07",
+      "dossier_doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FenceLexCounterexample/MaxLeanChunks/M2F12_Agg.lean",
+      "source_sha256": "287bd13fcfe48e71edd7d19e26eee73079f2e25fca85b7b8b8877da4b749bd8e",
+      "source_lines": 86,
+      "reader_sha256": "287bd13fcfe48e71edd7d19e26eee73079f2e25fca85b7b8b8877da4b749bd8e",
+      "reader_lines": 86,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "aac4ac790c644be6a21a643b0c1182d82be3b2b7a75d5f556c6724c51cbe5388",
+      "dossier_code_sha256": "5f9c30f09bc382d948bfa6ec001e455a4da2211dcf247adf8fd79e0313cc5c70",
+      "dossier_doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FenceLexCounterexample/MaxLeanHeadDiag.lean",
+      "source_sha256": "4284a74e50aeeb5c5e087a95131c5338435a531aa81c1e79b44ff3a2ad0d506d",
+      "source_lines": 917,
+      "reader_sha256": "4284a74e50aeeb5c5e087a95131c5338435a531aa81c1e79b44ff3a2ad0d506d",
+      "reader_lines": 917,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "b272cef134e2cea7d416042022ea420c09cd0dcea44ddd0a8ee4a4da4b17b8b8",
+      "dossier_code_sha256": "87cff8292f5c40108e68a8103f57ec5e6163feefc4a673de0dea6e620ea464b4",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "mod_doc"
+        ],
+        [
+          280,
+          false,
+          "mod_doc"
+        ],
+        [
+          785,
+          false,
+          "mod_doc"
+        ],
+        [
+          792,
+          false,
+          "decl_doc"
+        ],
+        [
+          811,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FenceLexCounterexample/PeelBCDAllAD.lean",
+      "source_sha256": "7348f5a54294ba07b0c7e81831ce9f2e9cea7323fb67fff32da13bef6a44c979",
+      "source_lines": 2083,
+      "reader_sha256": "7348f5a54294ba07b0c7e81831ce9f2e9cea7323fb67fff32da13bef6a44c979",
+      "reader_lines": 2083,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "b336b4ced853798f41e08b37488f23ee88682486dc52d0e9f4b68d22c36ca0b5",
+      "dossier_code_sha256": "5848add0ff1a7377759ff9254c3bad712b578db9f6d607bfafbca08036b73541",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ],
+        [
+          118,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ],
+        [
+          120,
+          false,
+          "decl_doc"
+        ],
+        [
+          135,
+          false,
+          "decl_doc"
+        ],
+        [
+          146,
+          false,
+          "decl_doc"
+        ],
+        [
+          257,
+          false,
+          "decl_doc"
+        ],
+        [
+          392,
+          false,
+          "decl_doc"
+        ],
+        [
+          582,
+          false,
+          "decl_doc"
+        ],
+        [
+          655,
+          false,
+          "decl_doc"
+        ],
+        [
+          678,
+          false,
+          "decl_doc"
+        ],
+        [
+          714,
+          false,
+          "decl_doc"
+        ],
+        [
+          803,
+          false,
+          "decl_doc"
+        ],
+        [
+          807,
+          false,
+          "mod_doc"
+        ],
+        [
+          832,
+          false,
+          "decl_doc"
+        ],
+        [
+          839,
+          false,
+          "decl_doc"
+        ],
+        [
+          841,
+          false,
+          "decl_doc"
+        ],
+        [
+          864,
+          false,
+          "decl_doc"
+        ],
+        [
+          866,
+          false,
+          "decl_doc"
+        ],
+        [
+          888,
+          false,
+          "decl_doc"
+        ],
+        [
+          992,
+          false,
+          "decl_doc"
+        ],
+        [
+          1000,
+          false,
+          "decl_doc"
+        ],
+        [
+          1039,
+          false,
+          "decl_doc"
+        ],
+        [
+          1101,
+          false,
+          "mod_doc"
+        ],
+        [
+          1107,
+          false,
+          "decl_doc"
+        ],
+        [
+          1156,
+          false,
+          "decl_doc"
+        ],
+        [
+          1199,
+          false,
+          "decl_doc"
+        ],
+        [
+          1230,
+          false,
+          "decl_doc"
+        ],
+        [
+          1235,
+          false,
+          "decl_doc"
+        ],
+        [
+          1240,
+          false,
+          "decl_doc"
+        ],
+        [
+          1253,
+          false,
+          "decl_doc"
+        ],
+        [
+          1266,
+          false,
+          "decl_doc"
+        ],
+        [
+          1538,
+          false,
+          "decl_doc"
+        ],
+        [
+          1613,
+          false,
+          "decl_doc"
+        ],
+        [
+          1689,
+          false,
+          "mod_doc"
+        ],
+        [
+          1772,
+          false,
+          "decl_doc"
+        ],
+        [
+          1840,
+          false,
+          "decl_doc"
+        ],
+        [
+          1859,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "FenceLexCounterexample/fidelity.json",
+      "source_sha256": "5c4b1f6b07ec3419fc7fa9a2fd6d8b36e5b7fcf11e38d9ec6e7f3a1b41ab671b",
+      "source_lines": 1336,
+      "reader_sha256": "2a31e931977c9b42ad93ee10acf9bd305b2616fd46d2a084ff5dfe4e84b9b182",
+      "reader_lines": 858,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
+    },
+    {
+      "path": "FenceLexCounterexample/receipt.json",
+      "source_sha256": "c3c4e70779385891a3188155a871063b7d16aa580eb5462f2945d23a32ee1ec3",
+      "source_lines": 10837,
+      "reader_sha256": "b6a129a8e44868da95e969eb263c2150bf552085f2b8dedbd0acb863fa498f48",
+      "reader_lines": 10420,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "37453e2547aced19a3973e755a95c9e12840489df38ccdc3bc577f5fe25fc956",
+      "source_lines": 33,
+      "reader_sha256": "54668792e16e501fdbeaa5c85d362710333af668e3fdc4011861385cfe655671",
+      "reader_lines": 35,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "68604e048fe7c42b2d20d4dc7e989be268b56345c566b3a451d0f96fad9e1d32",
+      "source_lines": 546,
+      "reader_sha256": "8a30f784805c4119ab8c5da9aabb38d7578b267bb9d034e96986d91149f90556",
+      "reader_lines": 547,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

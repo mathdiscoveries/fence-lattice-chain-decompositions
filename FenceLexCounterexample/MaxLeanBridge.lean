@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
 module
 
 public import FenceLexCounterexample.Basic
@@ -17,7 +22,7 @@ Authors: Tyler B. Hughes
 Connects every zero-Mathlib checker in `FenceLexCounterexample.MaxLeanKernel` to the mathematical
 definitions in `Basic.lean`, `LexChainDecomp.lean`, and `HeadBridge.lean`:
 1. Universal fence descriptor soundness `fenceDescs_spec (α : List ℕ)`.
-2. Universal linear-time order-ideal enumeration soundness `kGenIdeals_exact`, `kByRank_exact`,
+2. Universal edge-by-edge DP order-ideal enumeration soundness `kGenIdeals_exact`, `kByRank_exact`,
    `card_orderIdeal_eq_kGenIdeals`, `rankCount_eq_kRankSeq`, and `kCheckInterlacing_sound`.
 3. Composition enumeration completeness `mem_kComps_iff` and `kComps_nodup`.
 4. Positive linear-extension witness soundness `kCheckWitness_sound` and `kCheckWitnessBatch_sound`.
@@ -273,7 +278,7 @@ theorem fence_minimal_iff_lo_zero (α : List ℕ) (e : Fin (α.sum + 1)) :
     refine ⟨Finset.notMem_empty e, I, ⟨Finset.empty_subset _, ?_⟩, by simpa [OrderIdeal.bot] using hI⟩
     unfold OrderIdeal.rank; rw [hI]; simp [OrderIdeal.bot]
 
-/-! ## Section 3: Universal Linear-Time Ideal Generator Soundness (`kGenIdeals`, `kByRank`) -/
+/-! ## Section 3: Universal DP Ideal Generator Soundness (`kGenIdeals`, `kByRank`) -/
 
 /-- Valid bitmask predicate for a prefix edge list `dirs` (on `dirs.length + 1` vertices). -/
 private def IsValidDirMask (dirs : List Bool) (m : ℕ) : Prop :=
@@ -579,7 +584,7 @@ private theorem kGenIdealsLoop_spec (dirs : List Bool) :
           rw [hMeq, bit_add_two_pow_top hm_lt k, ite_eq_right_iff.mpr (fun h => by omega)] at hk1
           simp [prevB, hk1]
 
-/-- **Universal Linear-Time Ideal Enumeration Soundness:** `kGenIdeals α` contains every
+/-- **Universal DP Ideal Enumeration Soundness:** `kGenIdeals α` contains every
 `(idealMask I, I.rank)` of `fencePoset α` with no duplicates. -/
 theorem kGenIdeals_exact (α : List ℕ) :
     ((kGenIdeals α).map Prod.fst).Nodup ∧

@@ -26,7 +26,7 @@ This module proves:
    - MSS Conjecture 6.2 survival witness at `headFence` (`headWitnessLabeling`, 19-chain SCD/NCD).
    - Mode 1 vs Mode 2 separation at `F(3, 2, 2, 3)` (`f3223Mode2Labeling` valid linear extension
      with 16-chain Mode-2 BCD/NCD, and `f3223R3Labeling` non-linear extension with 16-chain Mode-1
-     BCD/NCD, matching `ERRATA.md` #1 & #3).
+     BCD/NCD).
 -/
 
 @[expose] public section
@@ -2331,7 +2331,7 @@ theorem refutation_mode1_of_checkAllM1 (hall : checkAllM1 10 0 1 [] = true)
     fun h => hnot_scd (heq.2.2.mp h)⟩
 
 /-- Soundness of `checkAllM2`: a `true` result refutes SCD, BCD, TCD, and NCD for every linear
-extension of `headFence` under Mode 2 (genuine 0/1-word reading, per `ERRATA.md`). -/
+extension of `headFence` under Mode 2 (genuine 0/1-word reading). -/
 theorem refutation_mode2_of_checkAllM2 (hall : checkAllM2 10 0 [] = true)
     (L : Fin 10 ≃ Fin 10) (hL : IsLinearExtension headFence L) :
     ¬ IsSCD (lcd .mode2 headFence L) ∧ ¬ IsBCD (lcd .mode2 headFence L) ∧
@@ -2563,7 +2563,7 @@ theorem headWitness_mode1_scd_ncd :
     rw [← this]; exact hcheck.2
   exact ⟨hscd, hscd.isNCD, hlen⟩
 
-/-! ## Section 7: Mode 1 vs Mode 2 Separation at `F(3, 2, 2, 3)` (`ERRATA.md` #1 & #3) -/
+/-! ## Section 7: Mode 1 vs Mode 2 Separation at `F(3, 2, 2, 3)` -/
 
 /-- The four-part fence composition `α = (3, 2, 2, 3)` (`n = 11`, `97` ideals). -/
 def f3223Alpha : List ℕ := [3, 2, 2, 3]
@@ -2809,7 +2809,7 @@ private theorem f3223ByRankAll_exact :
 
 /-- Explicit linear extension `[0, 1, 2, 5, 10, 4, 3, 9, 6, 8, 7]` of `F(3, 2, 2, 3)` whose
 **Mode-2** (genuine 0/1-word) LCD is a nested BCD (`16` chains), witnessing the Mode 1 vs Mode 2
-separation documented in `ERRATA.md` #1 & #3. -/
+separation between Mode 1 and Mode 2. -/
 def f3223Mode2Labeling : Fin 11 ≃ Fin 11 :=
   mkEquivFromLists
     [(0 : Fin 11), 1, 2, 6, 5, 3, 8, 10, 9, 7, 4]
@@ -2828,7 +2828,7 @@ theorem f3223Mode2_isLinearExtension :
   intro i hi
   exact decide_eq_true_eq.mp (List.all_eq_true.mp hall ⟨i, hi⟩ (List.mem_finRange _))
 
-/-- **Mode-2 Success Witness at `F(3, 2, 2, 3)` (`ERRATA.md` #1 & #3):**
+/-- **Mode-2 Success Witness at `F(3, 2, 2, 3)`:**
 The linear extension `f3223Mode2Labeling` yields a nested BCD (`16` chains) under Mode 2. -/
 theorem f3223Mode2_bcd_ncd :
     IsBCD (lcd .mode2 f3223Fence f3223Mode2Labeling) ∧

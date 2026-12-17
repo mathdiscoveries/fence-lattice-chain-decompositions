@@ -1,3 +1,8 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
 module
 
 public import FenceLexCounterexample.MaxLeanBridge
@@ -26,18 +31,22 @@ import FenceLexCounterexample.MaxLeanCensusN10 -- serialize CI lake build RAM
 Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
 Authors: Tyler B. Hughes
 
-Certifies in pure-kernel Lean 4 EVERY passing composition at `n = 11` (`512` total compositions):
-- `census_mode1_n11_passing`: all `499` compositions outside the `13`-element set `mode1FailsN11`
-  have a Mode-1 linear extension achieving `kTheorem12Goal α` (giving pure-kernel upper bound
-  `≤ 13` Mode-1 failures at `n = 11`, while `MaxLeanF3223` proves the two named Mode-1 failures
-  `F(3, 2, 2, 3)` and `F(3, 1, 1, 1, 1, 3)`).
-- `census_mode2_n11_passing`: all `485` compositions outside the `27`-element set `mode2FailsN11`
-  have a Mode-2 linear extension achieving `kTheorem12Goal α` (giving pure-kernel upper bound
-  `≤ 27` Mode-2 failures at `n = 11`).
+Certifies in pure-kernel Lean 4 passing witnesses at `n = 11` (`512` total compositions),
+establishing passing lower bounds of at least `499` Mode-1 and at least `485` Mode-2 passing
+compositions (equivalently failure upper bounds of at most `13` Mode-1 and at most `27` Mode-2
+failures):
+- `census_mode1_n11_passing`: every one of the `499` compositions outside the `13`-element list
+  `mode1FailsN11` has a Mode-1 linear extension achieving `kTheorem12Goal α` (giving the pure-kernel
+  passing lower bound `≥ 499` and failure upper bound `≤ 13` at `n = 11`, while `MaxLeanF3223`
+  proves the two named Mode-1 failures `F(3, 2, 2, 3)` and `F(3, 1, 1, 1, 1, 3)`).
+- `census_mode2_n11_passing`: every one of the `485` compositions outside the `27`-element list
+  `mode2FailsN11` has a Mode-2 linear extension achieving `kTheorem12Goal α` (giving the pure-kernel
+  passing lower bound `≥ 485` and failure upper bound `≤ 27` at `n = 11`).
 
 The remaining `11` unnamed Mode-1 `n = 11` failures (`1,366,344` extensions after even-palindromic
-symmetry) and `27` Mode-2 `n = 11` failures (`1,671,251` extensions) total `3,037,595` linear
-extensions across lattices of up to `209` ideals (`external_compute_scale`).
+symmetry) and `27` Mode-2 `n = 11` failures (`1,671,251` extensions) from the externally reported
+exact census total `3,037,595` linear extensions across lattices of up to `209` ideals
+(`external_compute_scale`) and are not replayed inside this Lean package.
 -/
 
 @[expose] public section
@@ -46,7 +55,9 @@ namespace FenceLexCounterexample
 
 open HeadKernel MaxLeanKernel
 
-/-- The `13` Mode-1 failing compositions at `n = 11` (`α.sum = 10`). -/
+/-- The `13` Mode-1 candidate failing compositions at `n = 11` (`α.sum = 10`) from the externally
+reported exact census; `F(3, 2, 2, 3)` and `F(3, 1, 1, 1, 1, 3)` are proved in Lean (`MaxLeanF3223`),
+while the remaining `11` unnamed refutations are external C/Python census counts. -/
 def mode1FailsN11 : List (List ℕ) :=
   [ [1, 1, 1, 1, 1, 2, 1, 1, 1],
     [1, 1, 1, 2, 1, 1, 1, 1, 1],
@@ -62,7 +73,8 @@ def mode1FailsN11 : List (List ℕ) :=
     [3, 1, 1, 1, 1, 3],
     [3, 2, 2, 3] ]
 
-/-- The `27` Mode-2 failing compositions at `n = 11` (`α.sum = 10`). -/
+/-- The `27` Mode-2 candidate failing compositions at `n = 11` (`α.sum = 10`) from the externally
+reported exact census (external C/Python census counts not replayed inside this Lean package). -/
 def mode2FailsN11 : List (List ℕ) :=
   [ [1, 1, 1, 2, 1, 1, 1, 1, 1],
     [1, 1, 1, 2, 1, 3, 1],
@@ -148,8 +160,9 @@ private theorem allWitM2N11_sound :
   · exact kCheckWitnessBatch_sound .mode2 _ WitM2N11_07_ok p h7
   · exact kCheckWitnessBatch_sound .mode2 _ WitM2N11_08_ok p h8
 
-/-- **Proposition 8(1) (`n = 11` Upper Bound, Pure Kernel):** Every one of the `499` compositions
-at `n = 11` outside `mode1FailsN11` admits a Mode-1 linear extension achieving `kTheorem12Goal α`. -/
+/-- **Proposition 8(1) (`n = 11` Passing Lower Bound / Failure Upper Bound, Pure Kernel):**
+Every one of the `499` compositions at `n = 11` outside `mode1FailsN11` admits a Mode-1 linear
+extension achieving `kTheorem12Goal α` (passing lower bound `≥ 499`, equivalently `≤ 13` failures). -/
 theorem census_mode1_n11_passing (α : List ℕ) (hpos : ∀ a ∈ α, 1 ≤ a) (hsum : α.sum = 10)
     (hnot : α ∉ mode1FailsN11) :
     ∃ L : Fin (α.sum + 1) ≃ Fin (α.sum + 1),
@@ -162,8 +175,9 @@ theorem census_mode1_n11_passing (α : List ℕ) (hpos : ∀ a ∈ α, 1 ≤ a) 
   · exact absurd hf hnot
   · exact allWitM1N11_sound p hp
 
-/-- **Proposition 8(2) (`n = 11` Upper Bound, Pure Kernel):** Every one of the `485` compositions
-at `n = 11` outside `mode2FailsN11` admits a Mode-2 linear extension achieving `kTheorem12Goal α`. -/
+/-- **Proposition 8(2) (`n = 11` Passing Lower Bound / Failure Upper Bound, Pure Kernel):**
+Every one of the `485` compositions at `n = 11` outside `mode2FailsN11` admits a Mode-2 linear
+extension achieving `kTheorem12Goal α` (passing lower bound `≥ 485`, equivalently `≤ 27` failures). -/
 theorem census_mode2_n11_passing (α : List ℕ) (hpos : ∀ a ∈ α, 1 ≤ a) (hsum : α.sum = 10)
     (hnot : α ∉ mode2FailsN11) :
     ∃ L : Fin (α.sum + 1) ≃ Fin (α.sum + 1),

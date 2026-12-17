@@ -4,7 +4,13 @@ Authors: Tyler B. Hughes
 -/
 module
 
-public import FenceLexCounterexample
+public import FenceLexCounterexample.Basic
+public import FenceLexCounterexample.LexChainDecomp
+public import FenceLexCounterexample.PeelBCDAllAD
+public import FenceLexCounterexample.HeadKernel
+public import FenceLexCounterexample.HeadChunks
+public import FenceLexCounterexample.HeadBridge
+public import FenceLexCounterexample.HeadCounterexample
 public import FenceLexCounterexample.MaxLeanHandExamples
 public import FenceLexCounterexample.MaxLeanF3223
 public import FenceLexCounterexample.MaxLeanCensusN10
@@ -39,7 +45,7 @@ theorem paper_prop_f3223_sep :
     f3223_mode2_bcd_count, f3223Mode2_isLinearExtension,
     f3223Mode2_bcd_ncd.1, f3223Mode2_bcd_ncd.2.1, f3223Mode2_bcd_ncd.2.2⟩
 
-/-- **Proposition 8 (Pure-Kernel `n ≤ 10` Census, `16,451`-Extension Diagnostics, and `n = 11` Upper Bounds):**
+/-- **Proposition 8 (Pure-Kernel `n ≤ 10` Census, `16,451`-Extension Diagnostics, and `n = 11` Passing Lower Bounds / Failure Upper Bounds):**
 Bundles all three numbered items of Proposition 8 into a single pure-kernel theorem. -/
 theorem paper_prop_census_n10_diag :
     (allCompsN2_10.length = 511 ∧
@@ -92,10 +98,12 @@ theorem paper_prop_census_n10_diag :
     census_counts_n11, census_mode1_n11_passing, census_mode2_n11_passing,
     card_orderIdeal_f311113, card_linearExtension_f311113, f311113_refutation_mode1⟩
 
-/-- **Proposition 9 (Lean-Proved Upper Bounds and Named Refutations at `n = 11`):**
-Pure-kernel Lean half of Proposition 9 (`lean_plus_cert`): all `499` passing Mode-1 compositions
-(`≤ 13` failures), all `485` passing Mode-2 compositions (`≤ 27` failures), and the two named
-Mode-1 refutations `F(3, 2, 2, 3)` and `F(3, 1, 1, 1, 1, 3)`. -/
+/-- **Proposition 9 (Lean-Proved Passing Lower Bounds / Failure Upper Bounds and Named Refutations at `n = 11`):**
+Pure-kernel Lean half of Proposition 9 (`lean_plus_cert`): `499` verified Mode-1 passing
+compositions (passing lower bound `≥ 499`, equivalently `≤ 13` failures), `485` verified Mode-2
+passing compositions (passing lower bound `≥ 485`, equivalently `≤ 27` failures), and the two named
+Mode-1 refutations `F(3, 2, 2, 3)` and `F(3, 1, 1, 1, 1, 3)`. The remaining `11` unnamed Mode-1 and
+`27` Mode-2 failures in the externally reported exact census are not replayed in this package. -/
 theorem paper_prop_census_n11_partial :
     ((kComps 10).length = 512 ∧
      mode1FailsN11.length = 13 ∧

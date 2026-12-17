@@ -17,7 +17,7 @@ import FenceLexCounterexample.PeelBCDAllAD -- serialize CI lake build RAM
 
 Direct formalization of Elizalde–Sagan (arXiv:2201.03044, Section 4.3; *Ann. Comb.*,
 DOI 10.1007/s00026-022-00600-8, Question 4.6) and McConville–Sagan–Smyth (arXiv:2008.13232,
-Section 6) lexicographic chain decompositions, incorporating `docs/shadow/round20/R20-3/ERRATA.md`:
+Section 6) lexicographic chain decompositions (both Mode 1 and Mode 2 conventions):
 
 1. **Mode 1 (`LexMode.mode1`, Elizalde–Sagan printed reading):** subsets of `Fin n` are written as
    increasing sequences of their labels under `L : Fin n ≃ Fin n` (`incLabelSeq L s`) and compared
@@ -114,7 +114,7 @@ def zeroOneWord {n : ℕ} (L : Fin n ≃ Fin n) (s : Finset (Fin n)) : List Bool
 def lexIncLT {n : ℕ} (L : Fin n ≃ Fin n) (s t : Finset (Fin n)) : Prop :=
   listLexLT (incLabelSeq L s) (incLabelSeq L t)
 
-/-- **Mode 2 (genuine 0/1-word reading, per `ERRATA.md`):** compare 0/1 words with `0 < 1`. -/
+/-- **Mode 2 (genuine 0/1-word reading):** compare 0/1 words with `0 < 1`. -/
 def lexWordLT {n : ℕ} (L : Fin n ≃ Fin n) (s t : Finset (Fin n)) : Prop :=
   listLexLT (zeroOneWord L s) (zeroOneWord L t)
 

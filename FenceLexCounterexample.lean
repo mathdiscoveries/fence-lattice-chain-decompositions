@@ -12,4 +12,9 @@ public import FenceLexCounterexample.HeadKernel
 public import FenceLexCounterexample.HeadChunks
 public import FenceLexCounterexample.HeadBridge
 public import FenceLexCounterexample.HeadCounterexample
-import FenceLexCounterexample.MaxLeanCensusN11Witnesses -- serialize CI lake build RAM
+public import FenceLexCounterexample.MaxLeanHandExamples
+public import FenceLexCounterexample.MaxLeanF3223
+public import FenceLexCounterexample.MaxLeanCensusN10
+public import FenceLexCounterexample.MaxLeanCensusN11Witnesses
+public import FenceLexCounterexample.MaxLeanHeadDiag
+public import FenceLexCounterexample.Draft2

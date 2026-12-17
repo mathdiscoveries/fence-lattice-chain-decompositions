@@ -12,9 +12,11 @@ project:
     |L(a,2,2,d)| = 5ad + 7a + 7d + 10 and constructs a nested BCD for every four-part fence
     F(a,2,2,d) (a, d >= 1), settling Conjecture 1.5 for that family; separates Mode 1 (0/12,000
     BCDs) from Mode 2 (598/12,000 BCDs) at F(3,2,2,3); and certifies the exhaustive n <= 10 census
-    (511 compositions), full 16,451-extension Mode-1 diagnostics, and n = 11 passing upper bounds.
-    Pure-kernel Lean 4.35 + Mathlib (6/7 main, 6/6 abstract, 88 compared theorems, 514 audited
-    declarations in archive, zero sorry, zero native_decide, standard axioms only; unrefereed).
+    (511 compositions), full 16,451-extension Mode-1 diagnostics, and n = 11 passing lower bounds
+    (>= 499 Mode-1, >= 485 Mode-2 passing; equivalently <= 13 and <= 27 failures).
+    Pure-kernel Lean 4.35 + Mathlib (6/7 main, 6/6 abstract, 88 compared theorems, 517 declarations
+    explicitly listed in FenceLexCounterexample.Verify, 196 separately checked Sanity theorems;
+    zero sorry and zero native_decide in the proved library, standard axioms only; unrefereed).
     https://mathdiscoveries.org/results/fence-lattice-chain-decompositions
   authors:
     - "Tyler B. Hughes"
@@ -30,27 +32,30 @@ sources:
   - title: "Fence Posets and Lexicographic Chain Decompositions: A 10-Element Counterexample and Nested F(a, 2, 2, d) Chains"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/fence-lattice-chain-decompositions"
+    id: "https://doi.org/10.5281/zenodo.25328849"
     type: paper
-    location: "https://mathdiscoveries.org/results/fence-lattice-chain-decompositions"
+    location: "https://doi.org/10.5281/zenodo.25328849"
     relationship: formalizes
     author_endorsement: participated
     note: >-
       Companion version 2 preprint. Covers 6/7 main results (86%) and all 6/6 abstract claims (100%)
-      unconditionally in pure-kernel Lean 4, plus the Lean upper bounds and two named Mode-1
+      unconditionally in pure-kernel Lean 4, plus the Lean n = 11 passing lower bounds
+      (>= 499 Mode-1, >= 485 Mode-2; failure upper bounds <= 13, <= 27) and two named Mode-1
       refutations for Proposition 9 (exact n = 11 census, lean_plus_cert): 88 compared theorems in
-      this repository and 514 audited declarations in the companion verification archive's
-      axiom-audit snapshot. Generated and checked by AI systems built and
-      directed by Tyler B. Hughes. No human mathematician has yet refereed the proof.
+      this repository (checked by Palomar Comparator after submission), 517 declarations explicitly
+      listed in FenceLexCounterexample/Verify.lean (and VerifyDraft2.lean), and 196 separately
+      checked sanity theorems in Sanity.lean. Generated and checked by AI systems. No human
+      mathematician has yet refereed the proof.
+      Companion page: https://mathdiscoveries.org/results/fence-lattice-chain-decompositions.
   - title: "Partial rank symmetry of distributive lattices for fences"
     authors:
       - "Sergi Elizalde"
       - "Bruce E. Sagan"
     id: "https://doi.org/10.1007/s00026-022-00600-8"
     type: paper
-    location: "Annals of Combinatorics 27(2) (2023), 433-454"
+    location: "Annals of Combinatorics 27(2) (2023), 433-454 (preprint arXiv:2201.03044)"
     relationship: background
-    note: "Poses Conjecture/Question 4.6 on linear-extension lexicographic chain decompositions of fence lattices. Preprint: https://arxiv.org/abs/2201.03044 (arXiv:2201.03044)."
+    note: "Poses Conjecture 4.6 (arXiv:2201.03044 v1) / Question 4.6 (published journal version) on linear-extension lexicographic chain decompositions of fence lattices."
   - title: "On a rank-unimodality conjecture of Morier-Genoud and Ovsienko"
     authors:
       - "Thomas McConville"
@@ -58,9 +63,9 @@ sources:
       - "Clifford Smyth"
     id: "https://doi.org/10.1016/j.disc.2021.112483"
     type: paper
-    location: "Discrete Mathematics 344(8) (2021), 112483"
+    location: "Discrete Mathematics 344(8) (2021), 112483 (preprint arXiv:2008.13232)"
     relationship: background
-    note: "Formulates Conjectures 1.4, 1.5, and 6.2 and introduces greedy lexicographic chain decompositions. Preprint: https://arxiv.org/abs/2008.13232 (arXiv:2008.13232)."
+    note: "Formulates Conjectures 1.4, 1.5, and 6.2 and introduces greedy lexicographic chain decompositions (arXiv:2008.13232)."
   - title: "Rank polynomials of fence posets are unimodal"
     authors:
       - "Ezgi Kantarci Oguz"
@@ -70,21 +75,85 @@ sources:
     location: "Discrete Mathematics 346(2) (2023), 113218"
     relationship: background
     note: "Proves rank unimodality and interlacing of fence ideal lattices (Theorem 1.2 of Elizalde-Sagan)."
+  - title: "q-deformed rationals and q-continued fractions"
+    authors:
+      - "Sophie Morier-Genoud"
+      - "Valentin Ovsienko"
+    id: "https://doi.org/10.1017/fms.2020.9"
+    type: paper
+    location: "Forum of Mathematics, Sigma 8 (2020), e13 (preprint arXiv:1812.00170)"
+    relationship: background
+    note: "Background source (open-access arXiv:1812.00170 abstract and Crossref metadata checked; paper body not consulted) motivating the q-deformed rational rank polynomials of fence posets."
+  - title: "Nested Chain Decompositions of Fence Ideal Lattices"
+    authors:
+      - "Carptopus"
+    id: "https://doi.org/10.5281/zenodo.24642604"
+    type: paper
+    location: "preprint, Zenodo (2026-11-29), doi:10.5281/zenodo.24642604"
+    relationship: background
+    note: >-
+      Carptopus, preprint, Zenodo (2026-11-29), doi:10.5281/zenodo.24642604
+      (v0.1-beta; no gap found; no machine-checked proof). AI systems
+      re-derived the proof of Conjecture 1.5 and the circular-fence
+      classification it rests on (Carptopus, preprint, Zenodo (2026),
+      doi:10.5281/zenodo.24634000) and found no gap; independent exact-integer
+      code rebuilt and validated the chain decompositions for every fence with
+      at most 18 vertices (open and circular), and a construction-free SAT
+      search found no counterexample up to 12 vertices. Neither preprint ships
+      a machine-checked proof. Conjecture 6.2 remains open.
+  - title: "Symmetric Chain Decompositions of Circular Fence Ideal Lattices"
+    authors:
+      - "Carptopus"
+    id: "https://doi.org/10.5281/zenodo.24634000"
+    type: paper
+    location: "preprint, Zenodo (2026), doi:10.5281/zenodo.24634000"
+    relationship: background
+    note: >-
+      Carptopus, preprint, Zenodo (2026), doi:10.5281/zenodo.24634000
+      (v0.1-beta; no gap found; no machine-checked proof). Circular-fence SCD
+      classification dependency of Carptopus, preprint, Zenodo (2026-11-29),
+      doi:10.5281/zenodo.24642604; AI systems re-derived the proof and found no
+      gap, independent exact-integer code rebuilt and validated circular
+      decompositions through 18 vertices, and a construction-free SAT check
+      found no counterexample through 12 vertices.
+  - title: "Covering Distributive Lattices by Intervals"
+    authors:
+      - "D. Duffus"
+      - "B. Sands"
+    id: "https://arxiv.org/abs/2401.15718"
+    type: paper
+    location: "Preprint, arXiv:2401.15718 (2024)"
+    relationship: background
+    note: "Neighbouring result from prior-work search (snippet reviewed): covers of the distributive lattice of order ideals of a poset by intervals; does not treat fence chain decompositions."
+  - title: "Rowmotion on fences"
+    authors:
+      - "S. Elizalde"
+      - "M. Plante"
+      - "T. Roby"
+      - "B. E. Sagan"
+    id: "https://doi.org/10.5802/alco.256"
+    type: paper
+    location: "Algebraic Combinatorics (2023), doi:10.5802/alco.256"
+    relationship: background
+    note: "Neighbouring result from prior-work search (snippet reviewed): dynamical algebraic combinatorics (rowmotion) on fence posets; does not treat chain decompositions."
 
 
 related_formalizations: []
 
 status:
   scope: >-
-    All 88 compared theorems in comparator.json and all 224 FenceLexCounterexample modules in this
-    repository compile cleanly under leanprover/lean4:v4.35.0 with Mathlib, zero sorry, zero
-    native_decide, and only standard axioms [propext, Classical.choice, Quot.sound]; all 514 public
-    declarations of the companion manuscript snapshot are axiom-audited in the downloadable
-    verification archive at mathdiscoveries.org. sorry_count does not count the sorry bodies of the
-    statements in Challenge.lean, which Solution.lean proves. In Proposition 9 (n = 11 exact census),
-    upper bounds (499 Mode-1 and 485 Mode-2 passing witnesses) and two named Mode-1 refutations are
-    proved in Lean 4 while the remaining 38 unnamed n = 11 refutations rely on archived external
-    C/Python census logs.
+    All 88 compared theorems in comparator.json and all 517 declarations explicitly listed in
+    FenceLexCounterexample/Verify.lean (and VerifyDraft2.lean) across the 230 .lean files in this
+    repository compile cleanly under leanprover/lean4:v4.35.0 with Mathlib, with zero sorry, zero
+    native_decide, and only standard axioms [propext, Classical.choice, Quot.sound] in Solution.lean
+    and the audited library; the 196 sanity theorems in FenceLexCounterexample/Sanity.lean are
+    checked separately. sorry_count does not count the 88 intentional sorry placeholders in
+    Challenge.lean, which Solution.lean proves and Palomar Comparator verifies after submission. In
+    Proposition 9 (n = 11 exact census), passing lower bounds (>= 499 Mode-1 and >= 485 Mode-2
+    passing witnesses, i.e., <= 13 and <= 27 failures)
+    and two named Mode-1 refutations are proved in Lean 4 while the remaining 38 unnamed n = 11
+    refutations are external C/Python census counts reported in the companion materials and not
+    replayed by this Lean package.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Classical.choice", "Quot.sound"]
@@ -93,29 +162,31 @@ automation:
   methods:
     - method: agent
       models: []
-      framework: "AI systems built and directed by Tyler B. Hughes"
-      tool_setup: "AI systems produced the computational discovery, repaired peel proof, Lean 4.35 pure-kernel formalization, and cross-family statement-fidelity audits (Google Gemini on version 1 claims; OpenAI Codex on version 2 Max-Lean claims)."
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build, FenceLexCounterexample/Verify.lean, VerifyDraft2.lean, VerifyMaxLean.lean, Sanity.lean), with independent Palomar Comparator verification running after submission; raw prompt transcripts and session logs are unrecorded in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine"
-      prompting_notes: "Statement-first pure-kernel formalization."
+      prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the published repository; automated AI systems carried out the computational discovery, the repaired peel proof, statement-first Lean 4 formalization, and statement-fidelity checks, while local mechanical proof checking was performed by the Lean 4 kernel and independent Palomar Comparator verification runs after submission."
   spend_usd: "not tracked"
-  notes: "AI systems built and directed by Tyler B. Hughes generated and checked this work. No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled the computational discovery, the repaired peel proof, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build and Verify.lean axiom checks) performed local mechanical proof checking and independent Palomar Comparator verification runs after submission. Raw prompt transcripts and session logs are unrecorded in this repository. No human mathematician has yet refereed the proof."
 
 fidelity:
-  divergences: "None on the 6 pure-kernel main results or 6 abstract claims; Proposition 9 (exact n = 11 failure counts: 13 Mode-1, 27 Mode-2) has its upper bounds (all 499 Mode-1 and 485 Mode-2 passing witnesses) and two named Mode-1 refutations (F(3,2,2,3) and F(3,1,1,1,1,3)) proved in pure-kernel Lean 4, while the remaining 11 unnamed Mode-1 and 27 Mode-2 n = 11 refutations (3,037,595 linear extensions) are discharged by archived external C/Python census logs."
+  divergences: "None on the 6 pure-kernel main results or 6 abstract claims as mapped in the shipped FenceLexCounterexample/fidelity.json ledger; Proposition 9 (exact n = 11 failure counts: 13 Mode-1, 27 Mode-2) has its passing lower bounds (>= 499 Mode-1 and >= 485 Mode-2 passing witnesses, equivalently failure upper bounds <= 13 and <= 27) and two named Mode-1 refutations (F(3,2,2,3) and F(3,1,1,1,1,3)) proved in pure-kernel Lean 4, while the remaining 11 unnamed Mode-1 and 27 Mode-2 n = 11 refutations (3,037,595 linear extensions) are reported in companion external C/Python census logs outside this standalone Lean package."
 
 review:
-  status: agent-reviewed
-  reviewers:
-    - "AI review agents directed by Tyler B. Hughes"
+  status: unchecked
+  reviewers: []
   notes: >-
-    All 9 Lean-attributed claims passed cross-family statement-fidelity audits (Google Gemini
-    against Anthropic formalizer on version 1 claims; OpenAI Codex against Google/Anthropic
-    formalizers on version 2 Max-Lean claims) and full axiom verification across all 88 compared
-    theorems in Palomar CI plus 514/514 declarations in the companion verification archive's
-    axiom-audit receipt. No human mathematician has yet refereed the proof.
+    Checked locally via FenceLexCounterexample/Verify.lean and VerifyDraft2.lean (517 explicitly
+    listed declarations; Solution.lean and the audited library contain zero sorry, zero
+    native_decide, and standard axioms only, while Challenge.lean holds the 88 intentional Palomar
+    Comparator sorry placeholders) alongside separately checked FenceLexCounterexample/Sanity.lean
+    (196 sanity theorems) and the pinned statement-fidelity manifest FenceLexCounterexample/fidelity.json
+    mapping the 88 compared theorems. Independent Palomar Comparator verification of Solution.lean
+    against Challenge.lean and automated editorial review take place in the Palomar submission
+    pipeline after submission. No human mathematician has yet refereed the proof.
 
 alignment:
   namespace: "FenceLexCounterexample"
@@ -473,4 +544,4 @@ alignment:
       module: "Solution"
       status: proved
 
-acknowledgements: "Built on Lean 4 and Mathlib."
+acknowledgements: "Built on Lean 4 and Mathlib; neighbouring results found in the full prior-work search: D. Duffus and B. Sands, Covering Distributive Lattices by Intervals (arXiv:2401.15718, 2024); S. Elizalde, M. Plante, T. Roby and B. E. Sagan, Rowmotion on fences (doi:10.5802/alco.256, 2023)."

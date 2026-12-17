@@ -1,0 +1,527 @@
+'FenceLexCounterexample.FinPoset.le_refl' does not depend on any axioms
+'FenceLexCounterexample.FinPoset.le_trans' does not depend on any axioms
+'FenceLexCounterexample.FinPoset.le_antisymm' does not depend on any axioms
+'FenceLexCounterexample.FinPoset.lt_iff_le_not_ge' does not depend on any axioms
+'FenceLexCounterexample.FinPoset.le_of_lt' does not depend on any axioms
+'FenceLexCounterexample.FinPoset.lt_of_le_of_ne' depends on axioms: [propext]
+'FenceLexCounterexample.FinPoset.lt_irrefl' depends on axioms: [propext]
+'FenceLexCounterexample.FinPoset.ne_of_lt' depends on axioms: [propext]
+'FenceLexCounterexample.FinPoset.lt_trans' depends on axioms: [propext]
+'FenceLexCounterexample.PosetIso.map_rel_iff' depends on axioms: [Quot.sound]
+'FenceLexCounterexample.PosetIso.map_lt_iff' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.fenceEdgeDirsAux_length' depends on axioms: [propext]
+'FenceLexCounterexample.fenceEdgeDirs_length' depends on axioms: [propext]
+'FenceLexCounterexample.fenceLe_iff_fenceLeBool' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.fenceLe_refl' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.fenceLe_antisymm' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.fenceLe_trans' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.fenceLe_of_coverEdge' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.fenceLe_iff_reflTransGen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.fenceEdgeDirsAux_append' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.fenceEdgeDirsAux_reverse_map_not' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.fenceEdgeUp_reverse_of_even' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.OrderIdeal.mem_carrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.OrderIdeal.ext_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.OrderIdeal.rank_le_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.OrderIdeal.rank_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.OrderIdeal.rank_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.fence_isLower_iff_coverEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.fence_isLower_iff_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.covers_iff_exists_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.covers_iff_covBy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.isAdjacentRel_map' does not depend on any axioms
+'FenceLexCounterexample.SaturatedChain.rank_getElem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.SaturatedChain.topRank_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.SaturatedChain.botRank_le_topRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.SaturatedChain.nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.SaturatedChain.sum_centered_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.IsSCD.isBCD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.IsSCD.isTCD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.IsBCD.isNCD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.IsTCD.isNCD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.IsSCD.isNCD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.ChainDecomp.flatten_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.ChainDecomp.flatten_toFinset_eq_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.sum_centered_rank_chainDecomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.sum_centered_rank_eq_zero_of_symmetric_ranks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FenceLexCounterexample.isBCD_iff_isSCD_of_symmetric_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.isTCD_iff_isSCD_of_symmetric_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.SaturatedChain.filter_rank_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.ChainDecomp.rankCount_eq_filter_chains' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FenceLexCounterexample.isNCD_iff_isSCD_of_symmetric_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.PosetIso.mapIdeal_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.PosetIso.mapIdeal_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.PosetIso.mapChain_botRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.PosetIso.mapChain_topRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.PosetIso.mapChainDecomp_isSCD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.PosetIso.mapChainDecomp_isBCD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.PosetIso.mapChainDecomp_isTCD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.PosetIso.mapChainDecomp_isNCD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.isLinearExtension_iff_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.isLinearExtension_fence_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.bit_finsetMask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.finsetMask_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.finsetMask_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.maskToFinset_finsetMask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.finsetMask_maskToFinset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.idealMask_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.idealMask_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.idealMask_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.bit_idealMask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.usedMatches_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.usedMatches_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.lexKeyPows_eq_lexKey' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.popAddableCover_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.extendRem_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.keyBucket_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.pickFromKeyed_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.runFullLCD_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.isLower_headFence_iff_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.headDescSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.card_orderIdeal_headFence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.rankCount_headFence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.hasSymmetricRanks_headFence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.headFence_unique_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.headFence_equiv_cd_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.card_linearExtension_headFence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.refutation_mode1_of_checkAllM1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.refutation_mode2_of_checkAllM2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.headWitness_not_linearExtension' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.headWitness_mode1_scd_ncd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.isLower_f3223Fence_iff_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.card_orderIdeal_f3223' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.f3223DescSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.f3223Mode2_isLinearExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.f3223Mode2_bcd_ncd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.f3223R3_not_linearExtension' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.f3223R3_mode1_bcd_ncd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.HeadKernel.headChunkM1_01' does not depend on any axioms
+'FenceLexCounterexample.HeadKernel.headChunkM1_02' does not depend on any axioms
+'FenceLexCounterexample.HeadKernel.headChunkM1_03' does not depend on any axioms
+'FenceLexCounterexample.HeadKernel.headChunkM1_04' does not depend on any axioms
+'FenceLexCounterexample.HeadKernel.headChunkM1_05' does not depend on any axioms
+'FenceLexCounterexample.HeadKernel.headChunkM1_06' does not depend on any axioms
+'FenceLexCounterexample.HeadKernel.headChunkM1_07' does not depend on any axioms
+'FenceLexCounterexample.HeadKernel.headChunkM1_08' does not depend on any axioms
+'FenceLexCounterexample.HeadKernel.headChunkM1_09' does not depend on any axioms
+'FenceLexCounterexample.HeadKernel.headChunkM1_10' does not depend on any axioms
+'FenceLexCounterexample.HeadKernel.headChunkM1_11' does not depend on any axioms
+'FenceLexCounterexample.HeadKernel.headChunkM1_12' does not depend on any axioms
+'FenceLexCounterexample.HeadKernel.headChunkM1_13' does not depend on any axioms
+'FenceLexCounterexample.HeadKernel.headChunkM1_14' does not depend on any axioms
+'FenceLexCounterexample.HeadKernel.headChunkM2_01' does not depend on any axioms
+'FenceLexCounterexample.HeadKernel.headChunkM2_02' does not depend on any axioms
+'FenceLexCounterexample.HeadKernel.headChunkM2_03' does not depend on any axioms
+'FenceLexCounterexample.HeadKernel.headChunkM2_04' does not depend on any axioms
+'FenceLexCounterexample.HeadKernel.headChunkM2_05' does not depend on any axioms
+'FenceLexCounterexample.HeadKernel.headChunkM2_06' does not depend on any axioms
+'FenceLexCounterexample.HeadKernel.headChunkM2_07' does not depend on any axioms
+'FenceLexCounterexample.HeadKernel.headChunkM2_08' does not depend on any axioms
+'FenceLexCounterexample.HeadKernel.headChunkM2_09' does not depend on any axioms
+'FenceLexCounterexample.HeadKernel.headChunkM2_10' does not depend on any axioms
+'FenceLexCounterexample.HeadKernel.headChunkM2_11' does not depend on any axioms
+'FenceLexCounterexample.HeadKernel.headChunkM2_12' does not depend on any axioms
+'FenceLexCounterexample.HeadKernel.headChunkM2_13' does not depend on any axioms
+'FenceLexCounterexample.HeadKernel.headChunkM2_14' does not depend on any axioms
+'FenceLexCounterexample.HeadKernel.headAllM1' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.HeadKernel.headAllM2' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.headFence_refutation_mode1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.headFence_refutation_mode2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.listLexLT_irrefl' does not depend on any axioms
+'FenceLexCounterexample.listLexLT_asymm' does not depend on any axioms
+'FenceLexCounterexample.listLexLT_map' depends on axioms: [propext]
+'FenceLexCounterexample.boolListVal_lt_two_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.listLexLT_bool_iff_val_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.boolListVal_ofFn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.boolListVal_zeroOneWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.lexKey_lt_two_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.lexWordLT_iff_lexKey_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.lexKey_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.lexIncLT_iff_lexKey_gt_of_card_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.lexIncLT_iff_lexWordLT_rev_of_card_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FenceLexCounterexample.modeKey_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.lexLT_iff_modeKey_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.lexIncLT_insert_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.lexWordLT_insert_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.pickLexMin_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.pickLexMin_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.pickLexMin_eq_of_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.pickLexMin_lexLT_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.extendChain_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.minRank_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.exists_mem_minRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.lcdAux_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.lcdAux_cons_of_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.not_isNCD_of_mem_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.modeKey_mapIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.pickLexMin_mapIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.extendChain_mapIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.lcdAux_mapIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.lcd_mapChainDecomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.SatisfiesGoal.isNCD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.PosetIso.mapChainDecomp_satisfiesGoal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FenceLexCounterexample.goalOk_iff_prop' depends on axioms: [propext]
+'FenceLexCounterexample.satisfiesGoal_iff_all_goalOk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.kEdgeDirsAux_eq' depends on axioms: [propext]
+'FenceLexCounterexample.kEdgeDirs_eq' depends on axioms: [propext]
+'FenceLexCounterexample.kEdgeUp_eq' depends on axioms: [propext]
+'FenceLexCounterexample.fenceDescs_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.fence_minimal_iff_lo_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.kGenIdeals_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.card_orderIdeal_eq_kGenIdeals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.kByRank_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.rankCount_eq_kRankSeq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.kCheckInterlacing_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.mem_kComps_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.kCheckLinExt_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.kFullLCD_eq_runFullLCD' does not depend on any axioms
+'FenceLexCounterexample.kCheckWitness_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.kCheckWitnessBatch_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.refutation_mode1_of_kCheckAllM1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.refutation_mode1_of_kCheckAllM1Sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.refutation_mode2_of_kCheckAllM2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.kByRank_drop2_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.kByRank_drop2_take_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.card_goodLinExt_eq_kCountGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.card_goodLinExt_eq_two_mul_sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.card_linearExtension_of_dp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.census_counts_n2_10' depends on axioms: [propext]
+'FenceLexCounterexample.card_orderIdeal_f12121' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.census_mode1_n2_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.m2f01_refutation_mode2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.m2f02_refutation_mode2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.m2f03_refutation_mode2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.m2f04_refutation_mode2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.m2f05_refutation_mode2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.m2f06_refutation_mode2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.m2f07_refutation_mode2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.m2f08_refutation_mode2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.m2f09_refutation_mode2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.m2f10_refutation_mode2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.m2f11_refutation_mode2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.m2f12_refutation_mode2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.census_mode2_n2_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.census_counts_n11' does not depend on any axioms
+'FenceLexCounterexample.census_mode1_n11_passing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.census_mode2_n11_passing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.MaxLeanKernel.kCheckAllM1Sym_succ' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.kCheckAllM2_succ' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.all_step_descs' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.MaxLeanKernel.all_step_sym' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.MaxLeanKernel.kCountGood_unfold' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.MaxLeanKernel.kCountBranch_cant' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.kCountBranch_sym' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.kCountBranch_hit' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.HeadDiagAcc.add_assoc' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.HeadDiagAcc.add_zero_right' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.kRecordHeadIvs_shift' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.kDiagHeadM1Aux_lens' depends on axioms: [Quot.sound]
+'FenceLexCounterexample.MaxLeanKernel.kDiagHeadM1Aux_shift' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.MaxLeanKernel.kDiagHeadM1_unfold' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.MaxLeanKernel.kDiagBranch_cant' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.kDiagBranch_hit' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.f311113M1_leaf_00' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f311113M1_leaf_01' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f311113M1_leaf_02' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f311113M1_leaf_03' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f311113M1_leaf_04' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f311113M1_leaf_05' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f311113M1_leaf_06' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f311113M1_leaf_07' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f311113M1_leaf_08' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f311113M1_leaf_09' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f311113M1_leaf_10' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f311113M1_leaf_11' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f311113M1_leaf_12' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f311113M1_leaf_13' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f311113M1_leaf_14' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f311113M1_leaf_15' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f311113M1_leaf_16' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f311113M1_leaf_17' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f311113M1_leaf_18' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f311113M1_leaf_19' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f311113M1_leaf_20' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f311113M1_leaf_21' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f311113AllM1Sym' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.MaxLeanKernel.f3223M1_leaf_00' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223M1_leaf_01' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223M1_leaf_02' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223M1_leaf_03' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223M1_leaf_04' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223M1_leaf_05' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223M1_leaf_06' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223M1_leaf_07' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223M1_leaf_08' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223M1_leaf_09' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223M1_leaf_10' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223M1_leaf_11' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223M1_leaf_12' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223M1_leaf_13' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223M1_leaf_14' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223M1_leaf_15' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223AllM1Sym' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.MaxLeanKernel.f3223M2Cnt_leaf_00' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223M2Cnt_leaf_01' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223M2Cnt_leaf_02' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223M2Cnt_leaf_03' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223M2Cnt_leaf_04' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223M2Cnt_leaf_05' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223M2Cnt_leaf_06' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223M2Cnt_leaf_07' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223M2Cnt_leaf_08' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223M2Cnt_leaf_09' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223M2Cnt_leaf_10' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223M2Cnt_leaf_11' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223M2Cnt_leaf_12' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223M2Cnt_leaf_13' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223M2Cnt_leaf_14' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223M2Cnt_leaf_15' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.f3223M2HalfCount' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_00' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_01' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_02' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_03' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_04' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_05' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_06' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_07' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_08' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_09' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_10' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_11' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_12' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_13' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_14' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_15' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_16' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_17' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_18' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_19' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_20' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_21' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_22' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_23' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_24' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_25' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_26' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_27' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_28' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_29' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_30' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_31' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_32' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_33' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_34' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_35' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_36' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_37' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_38' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_39' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_40' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_41' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_42' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_43' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_44' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_45' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiag_leaf_46' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.headDiagAll' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.MaxLeanKernel.interlacing_m1_9' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.interlacing_m10' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.m2f01_leaf_00' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f01AllM2' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f02_leaf_00' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f02AllM2' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f03_leaf_00' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f03AllM2' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f04_leaf_00' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f04_leaf_01' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f04_leaf_02' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f04_leaf_03' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f04_leaf_04' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f04_leaf_05' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f04AllM2' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.MaxLeanKernel.m2f05_leaf_00' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f05AllM2' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f06_leaf_00' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f06AllM2' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f07_leaf_00' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f07_leaf_01' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f07_leaf_02' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f07_leaf_03' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f07_leaf_04' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f07_leaf_05' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f07_leaf_06' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f07_leaf_07' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f07_leaf_08' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f07AllM2' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.MaxLeanKernel.m2f08_leaf_00' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f08_leaf_01' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f08_leaf_02' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f08_leaf_03' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f08_leaf_04' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f08_leaf_05' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f08AllM2' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.MaxLeanKernel.m2f09_leaf_00' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f09_leaf_01' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f09_leaf_02' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f09_leaf_03' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f09_leaf_04' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f09_leaf_05' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f09_leaf_06' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f09_leaf_07' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f09_leaf_08' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f09_leaf_09' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f09AllM2' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.MaxLeanKernel.m2f10_leaf_00' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f10_leaf_01' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f10_leaf_02' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f10_leaf_03' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f10_leaf_04' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f10_leaf_05' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f10_leaf_06' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f10_leaf_07' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f10_leaf_08' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f10_leaf_09' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f10_leaf_10' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f10_leaf_11' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f10_leaf_12' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f10_leaf_13' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f10_leaf_14' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f10_leaf_15' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f10_leaf_16' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f10_leaf_17' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f10_leaf_18' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f10_leaf_19' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f10_leaf_20' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f10_leaf_21' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f10_leaf_22' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f10AllM2' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.MaxLeanKernel.m2f11_leaf_00' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f11_leaf_01' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f11_leaf_02' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f11_leaf_03' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f11_leaf_04' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f11_leaf_05' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f11_leaf_06' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f11_leaf_07' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f11_leaf_08' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f11_leaf_09' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f11_leaf_10' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f11_leaf_11' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f11_leaf_12' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f11AllM2' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.MaxLeanKernel.m2f12_leaf_00' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f12_leaf_01' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f12_leaf_02' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f12_leaf_03' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f12_leaf_04' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f12_leaf_05' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f12_leaf_06' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f12_leaf_07' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f12_leaf_08' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f12_leaf_09' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f12_leaf_10' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f12_leaf_11' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f12_leaf_12' does not depend on any axioms
+'FenceLexCounterexample.MaxLeanKernel.m2f12AllM2' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.MaxLeanKernel.WitM1N10_01_ok' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.WitM1N10_02_ok' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.WitM1N10_03_ok' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.WitM1N10_04_ok' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.WitM1N10_05_ok' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.WitM1N11_01_ok' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.WitM1N11_02_ok' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.WitM1N11_03_ok' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.WitM1N11_04_ok' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.WitM1N11_05_ok' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.WitM1N11_06_ok' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.WitM1N11_07_ok' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.WitM1N11_08_ok' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.WitM2N10_01_ok' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.WitM2N10_02_ok' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.WitM2N10_03_ok' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.WitM2N10_04_ok' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.WitM2N10_05_ok' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.WitM2N11_01_ok' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.WitM2N11_02_ok' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.WitM2N11_03_ok' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.WitM2N11_04_ok' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.WitM2N11_05_ok' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.WitM2N11_06_ok' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.WitM2N11_07_ok' depends on axioms: [propext]
+'FenceLexCounterexample.MaxLeanKernel.WitM2N11_08_ok' depends on axioms: [propext]
+'FenceLexCounterexample.rankCount_f3223' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.card_linearExtension_f3223' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.f3223_refutation_mode1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.f3223_mode2_bcd_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.card_orderIdeal_f311113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.card_linearExtension_f311113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.f311113_refutation_mode1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.card_orderIdeal_f111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.rankCount_f111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.hasSymmetricRanks_f111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.card_linearExtension_f111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.card_mode1_scd_f111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.card_mode2_scd_f111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.esExt241_isLinearExtension' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.esIdeal241_incLabelSeq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.headFirstExt_isLinearExtension' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.headBestExt_isLinearExtension' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.headFirstExt_mode1_summary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.headBestExt_mode1_summary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.theorem12_interlacing_n2_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.headFence_mode1_diagnostics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.headFence_mode1_at_least_two_off_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FenceLexCounterexample.sum_a22d' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.fenceEdgeDirs_a22d' depends on axioms: [propext]
+'FenceLexCounterexample.fenceEdgeUp_a22d_lt_a' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.fenceEdgeUp_a22d_mid1' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.fenceEdgeUp_a22d_mid2' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.fenceEdgeUp_a22d_tail' depends on axioms: [propext]
+'FenceLexCounterexample.Core.ofFlags_roundtrip' depends on axioms: [propext]
+'FenceLexCounterexample.Core.hasV_ofFlags' depends on axioms: [propext]
+'FenceLexCounterexample.WCoord.rank_of_coversW' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.PeelCoord.aPrime_le_succ' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.PeelCoord.memPred_le_a' depends on axioms: [propext]
+'FenceLexCounterexample.PeelCoord.memPred_M1' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.PeelCoord.memPred_V' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.PeelCoord.memPred_M2' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.PeelCoord.memPred_Q' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.PeelCoord.memPred_tail' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.PeelCoord.toIdeal_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.PeelCoord.covers_of_inc_aPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.PeelCoord.covers_of_coversW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.card_orderIdeal_F_a22d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.card_orderIdeal_F_k22k' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.WChain.baseH_le_heightAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.WChain.rank_atIdx' depends on axioms: [propext, Quot.sound]
+'FenceLexCounterexample.WChain.hookCoords_ne_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.WChain.hookChain_botRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.WChain.hookChain_topRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.WChain.hookChain_rank_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.WChain.mem_hookCoords_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.WChain.allHooks_pairwise_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.WChain.allHooks_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.WChain.allHooks_mem_w' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.unrepaired_step3_misses_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.exists_bcd_F_a22d_ge2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.exists_bcd_F_a221' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.exists_bcd_F_1221' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.exists_bcd_and_ncd_F_a22d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.exists_bcd_and_ncd_F_k22k' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.paper_prop_f3223_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.paper_prop_census_n10_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.paper_prop_census_n11_partial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.OrderIdeal.ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.extendChain_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FenceLexCounterexample.lcdAux_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

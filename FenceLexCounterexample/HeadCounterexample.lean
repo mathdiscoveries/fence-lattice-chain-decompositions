@@ -9,12 +9,12 @@ public import FenceLexCounterexample.HeadBridge
 public import FenceLexCounterexample.HeadChunks
 
 /-!
-# Headline Pure-Kernel Refutations at `headFence = F(2, 1, 1, 1, 1, 1, 2)` (`R20-3-1` & `ERRATA.md`)
+# Headline Pure-Kernel Refutations at `headFence = F(2, 1, 1, 1, 1, 1, 2)` (Mode 1 & Mode 2)
 
 Assembles the exhaustive 28-chunk pure-kernel verification (`HeadChunks`) with the soundness
 bridge (`HeadBridge`) to conclude unconditionally that across all `16,451` linear extensions of
 `F(2, 1, 1, 1, 1, 1, 2)`, BOTH Mode 1 (Elizalde–Sagan printed reading, refuting Conjecture 4.6 /
-Question 4.6) AND Mode 2 (genuine 0/1-word reading, per `ERRATA.md` #1 & #3) fail to yield an
+Question 4.6) AND Mode 2 (genuine 0/1-word reading) fail to yield an
 SCD, BCD, TCD, or NCD.
 -/
 
@@ -31,7 +31,7 @@ theorem headFence_refutation_mode1 (L : Fin 10 ≃ Fin 10) (hL : IsLinearExtensi
     ¬ IsTCD (lcd .mode1 headFence L) ∧ ¬ IsNCD (lcd .mode1 headFence L) :=
   refutation_mode1_of_checkAllM1 HeadKernel.headAllM1 L hL
 
-/-- **Headline Pure-Kernel Refutation under Mode 2 (Genuine 0/1-Word Reading, per `ERRATA.md` #1 & #3):**
+/-- **Headline Pure-Kernel Refutation under Mode 2 (Genuine 0/1-Word Reading):**
 Across all `16,451` linear extensions of `headFence = F(2, 1, 1, 1, 1, 1, 2)`, the Mode-2
 lexicographic chain decomposition ALSO fails to be an SCD, BCD, TCD, or NCD. -/
 theorem headFence_refutation_mode2 (L : Fin 10 ≃ Fin 10) (hL : IsLinearExtension headFence L) :
