@@ -93,14 +93,11 @@ sources:
     relationship: background
     note: >-
       Carptopus, preprint, Zenodo (2026-11-29), doi:10.5281/zenodo.24642604
-      (v0.1-beta; no gap found; no machine-checked proof). AI systems
-      re-derived the proof of Conjecture 1.5 and the circular-fence
-      classification it rests on (Carptopus, preprint, Zenodo (2026),
-      doi:10.5281/zenodo.24634000) and found no gap; independent exact-integer
-      code rebuilt and validated the chain decompositions for every fence with
-      at most 18 vertices (open and circular), and a construction-free SAT
-      search found no counterexample up to 12 vertices. Neither preprint ships
-      a machine-checked proof. Conjecture 6.2 remains open.
+      (v0.1-beta; full text read; no machine-checked proof shipped). Claims a
+      general proof of McConville-Sagan-Smyth Conjecture 1.5 resting on
+      Carptopus, preprint, Zenodo (2026), doi:10.5281/zenodo.24634000. Leaves
+      Conjecture 6.2 open; no validation of the Carptopus preprints is shipped
+      in this repository.
   - title: "Symmetric Chain Decompositions of Circular Fence Ideal Lattices"
     authors:
       - "Carptopus"
@@ -110,12 +107,10 @@ sources:
     relationship: background
     note: >-
       Carptopus, preprint, Zenodo (2026), doi:10.5281/zenodo.24634000
-      (v0.1-beta; no gap found; no machine-checked proof). Circular-fence SCD
-      classification dependency of Carptopus, preprint, Zenodo (2026-11-29),
-      doi:10.5281/zenodo.24642604; AI systems re-derived the proof and found no
-      gap, independent exact-integer code rebuilt and validated circular
-      decompositions through 18 vertices, and a construction-free SAT check
-      found no counterexample through 12 vertices.
+      (v0.1-beta; full text read; no machine-checked proof shipped).
+      Circular-fence SCD classification dependency cited by Carptopus,
+      preprint, Zenodo (2026-11-29), doi:10.5281/zenodo.24642604; no validation
+      of this preprint is shipped in this repository.
   - title: "Covering Distributive Lattices by Intervals"
     authors:
       - "D. Duffus"
